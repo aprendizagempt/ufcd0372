@@ -21,6 +21,7 @@
             padding-bottom: 70px;
         }
         .container {
+            width: 100%;
             max-width: 1200px;
             margin: 0 auto;
             padding: 16px;
@@ -81,47 +82,37 @@
             right: 16px;
             top: 16px;
             z-index: 1001;
+            display: none;
         }
         .nav-menu {
-            display: none;
-            flex-direction: column;
-            background: rgba(255,255,255,0.95);
-            padding: 20px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            position: fixed;
-            top: 70px;
-            left: 16px;
-            right: 16px;
-            z-index: 1000;
-            max-height: 70vh;
-            overflow-y: auto;
-            gap: 12px;
-        }
-        .nav-menu.active {
             display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 16px 0;
         }
         .nav-link {
-            padding: 14px 20px;
-            border-radius: 12px;
+            padding: 10px 16px;
+            border-radius: 20px;
             text-decoration: none;
-            color: #2563eb;
-            font-weight: 600;
-            font-size: 1rem;
-            background: white;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            text-align: center;
+            color: white;
+            font-weight: 500;
+            font-size: 0.9rem;
+            background: rgba(255,255,255,0.2);
             transition: all 0.3s ease;
+            text-align: center;
+            min-width: 120px;
+            max-width: 140px;
         }
-        .nav-link:hover {
+        .nav-link:hover, .nav-link.active {
+            background: white;
+            color: #2563eb;
             transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-            background: #dbeafe;
         }
 
         /* Sections */
         section {
-            margin: 24px 0;
+            margin: 32px 0;
             scroll-margin-top: 100px;
         }
         .section-card {
@@ -132,7 +123,7 @@
             margin-bottom: 24px;
         }
         .section-header {
-            height: 160px;
+            height: 200px;
             background-size: cover;
             background-position: center;
             display: flex;
@@ -150,7 +141,7 @@
             background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
         }
         .section-title {
-            font-size: 1.5rem;
+            font-size: 1.8rem;
             font-weight: 700;
             color: white;
             position: relative;
@@ -158,7 +149,7 @@
             margin-bottom: 8px;
         }
         .section-subtitle {
-            font-size: 0.95rem;
+            font-size: 1.1rem;
             color: rgba(255,255,255,0.9);
             position: relative;
             z-index: 1;
@@ -169,7 +160,7 @@
 
         /* Content */
         h3 {
-            font-size: 1.3rem;
+            font-size: 1.4rem;
             font-weight: 700;
             color: #1e293b;
             margin: 16px 0 8px;
@@ -197,14 +188,9 @@
         }
         .stat-grid {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr 1fr;
             gap: 12px;
             margin: 16px 0;
-        }
-        @media (min-width: 768px) {
-            .stat-grid {
-                grid-template-columns: 1fr 1fr;
-            }
         }
         .stat-item {
             text-align: center;
@@ -214,19 +200,9 @@
         }
         .market-grid {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
             gap: 16px;
             margin: 20px 0;
-        }
-        @media (min-width: 768px) {
-            .market-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-        @media (min-width: 1024px) {
-            .market-grid {
-                grid-template-columns: 1fr 1fr 1fr 1fr;
-            }
         }
 
         /* Quiz */
@@ -235,11 +211,11 @@
             border-radius: 16px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.08);
             padding: 20px;
-            margin: 24px 0;
+            margin: 32px 0;
         }
         .quiz-title {
             text-align: center;
-            font-size: 1.5rem;
+            font-size: 1.6rem;
             font-weight: 700;
             margin-bottom: 16px;
             color: #1e293b;
@@ -315,33 +291,6 @@
             border-color: #2563eb;
             background: #dbeafe;
             font-weight: 600;
-        }
-        .option.correct {
-            border-color: #10b981;
-            background: #dcfce7;
-            color: #059669;
-        }
-        .option.incorrect {
-            border-color: #ef4444;
-            background: #fee2e2;
-            color: #dc2626;
-        }
-        .feedback {
-            margin-top: 16px;
-            padding: 16px;
-            border-radius: 12px;
-            font-weight: 600;
-            display: none;
-        }
-        .feedback.correct {
-            background: #dcfce7;
-            color: #059669;
-            border: 1px solid #86efac;
-        }
-        .feedback.incorrect {
-            background: #fee2e2;
-            color: #dc2626;
-            border: 1px solid #fca5a5;
         }
         .quiz-controls {
             display: flex;
@@ -445,11 +394,11 @@
             border-radius: 16px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.08);
             padding: 20px;
-            margin: 24px 0;
+            margin: 32px 0;
         }
         .form-title {
             text-align: center;
-            font-size: 1.5rem;
+            font-size: 1.6rem;
             font-weight: 700;
             margin-bottom: 16px;
             color: #1e293b;
@@ -515,22 +464,93 @@
             visibility: visible;
         }
 
-        /* Animations */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            .mobile-nav-toggle {
+                display: block;
+            }
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                background: rgba(255,255,255,0.95);
+                padding: 20px;
+                border-radius: 16px;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                position: fixed;
+                top: 70px;
+                left: 16px;
+                right: 16px;
+                z-index: 1000;
+                max-height: 70vh;
+                overflow-y: auto;
+                gap: 12px;
+            }
+            .nav-menu.active {
+                display: flex;
+            }
+            .section-header {
+                height: 160px;
+            }
+            .market-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .stat-grid {
+                grid-template-columns: 1fr;
+            }
         }
-        section {
-            animation: fadeIn 0.6s ease-out;
+
+        @media (max-width: 480px) {
+            .header-title {
+                font-size: 1.5rem;
+            }
+            .section-title {
+                font-size: 1.5rem;
+            }
+            .market-grid {
+                grid-template-columns: 1fr;
+            }
+            .quiz-title {
+                font-size: 1.4rem;
+            }
+            .form-title {
+                font-size: 1.4rem;
+            }
+        }
+
+        /* Desktop Styles */
+        @media (min-width: 1024px) {
+            .container {
+                padding: 0 40px;
+            }
+            .header-title {
+                font-size: 2.5rem;
+            }
+            .section-header {
+                height: 300px;
+            }
+            .nav-link {
+                min-width: 140px;
+                padding: 12px 20px;
+                font-size: 1rem;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .quiz-title {
+                font-size: 2rem;
+            }
+            .form-title {
+                font-size: 2rem;
+            }
         }
     </style>
 </head>
 <body>
     <header>
         <button class="mobile-nav-toggle" id="navToggle">☰</button>
-        <h1 class="header-title">UFCD 0372</h1>
+        <h1 class="header-title">Curso UFCD 0372</h1>
         <p class="header-subtitle">Comércio – Evolução e Modelos Organizacionais</p>
-        <a href="MANUAL-ufcd-0372.pdf" class="download-btn" target="_blank">📥 Download PDF</a>
+        <a href="MANUALufcd0372.pdf" class="download-btn" target="_blank">📥 Download PDF</a>
         
         <div class="nav-menu" id="navMenu">
             <a href="#sector-comercio" class="nav-link">Sector do Comércio</a>
@@ -546,7 +566,7 @@
         <!-- Section 1 -->
         <section id="sector-comercio">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/800x400/1e40af/ffffff?text=História+do+Comércio');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/1e40af/ffffff?text=História+do+Comércio');">
                     <h2 class="section-title">1. Sector do Comércio</h2>
                     <p class="section-subtitle">Evolução histórica e teorias</p>
                 </div>
@@ -563,7 +583,7 @@
         <!-- Section 2 -->
         <section id="evolucao-portugal">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/800x400/059669/ffffff?text=Evolução+Portugal');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/059669/ffffff?text=Evolução+Portugal');">
                     <h2 class="section-title">Evolução em Portugal</h2>
                     <p class="section-subtitle">Marcos históricos da modernização</p>
                 </div>
@@ -584,7 +604,7 @@
         <!-- Section 3 -->
         <section id="caracterizacao-sector">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/800x400/7c3aed/ffffff?text=Caracterização');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/7c3aed/ffffff?text=Caracterização');">
                     <h2 class="section-title">Caracterização do Sector</h2>
                     <p class="section-subtitle">Dados e tendências atuais</p>
                 </div>
@@ -610,7 +630,7 @@
         <!-- Section 4 -->
         <section id="modelos-organizacionais">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/800x400/dc2626/ffffff?text=Modelos');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/dc2626/ffffff?text=Modelos');">
                     <h2 class="section-title">Modelos Organizacionais</h2>
                     <p class="section-subtitle">Estruturas e estratégias</p>
                 </div>
@@ -798,8 +818,8 @@
                             `<div class="option" data-index="${i}">${String.fromCharCode(65 + i)}) ${option}</div>`
                         ).join('')}
                     </div>
-                    <div class="feedback correct">✓ Correto! ${q.e}</div>
-                    <div class="feedback incorrect">✗ Incorreto. ${q.e}</div>
+                    <div class="feedback correct" style="display:none; background:#dcfce7; padding:16px; border-radius:12px; margin-top:16px; border:1px solid #86efac;">✓ Correto! ${q.e}</div>
+                    <div class="feedback incorrect" style="display:none; background:#fee2e2; padding:16px; border-radius:12px; margin-top:16px; border:1px solid #fca5a5;">✗ Incorreto. ${q.e}</div>
                 </div>
             `;
             
@@ -814,8 +834,6 @@
                     opt.classList.add('selected');
                 }
             });
-            
-            document.querySelectorAll('.feedback').forEach(f => f.style.display = 'none');
             
             document.getElementById('prevBtn').disabled = index === 0;
             if (index === quizData.length - 1) {
