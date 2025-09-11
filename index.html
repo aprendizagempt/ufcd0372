@@ -42,14 +42,14 @@
             padding: 0 20px;
         }
 
-        /* Header Styles */
+        /* Header Styles - Only visible at top */
         header {
             background: white;
             box-shadow: var(--shadow);
-            padding: 1.5rem 0;
+            padding: 2rem 0;
             position: relative;
             z-index: 100;
-            margin-bottom: 0;
+            margin-bottom: 2rem;
         }
 
         .header-content {
@@ -57,7 +57,6 @@
             flex-direction: column;
             align-items: center;
             text-align: center;
-            margin-bottom: 1rem;
         }
 
         .header-title {
@@ -76,7 +75,7 @@
         .header-info {
             font-size: 0.875rem;
             color: var(--gray);
-            margin-bottom: 1.5rem;
+            margin-bottom: 2rem;
         }
 
         .download-btn {
@@ -102,24 +101,23 @@
             background: linear-gradient(90deg, var(--primary-dark), #1e40af);
         }
 
-        /* Navigation Menu - Extended in one line */
+        /* Navigation */
         .nav-container {
             background: white;
             box-shadow: var(--shadow);
-            padding: 0.5rem 0;
-            margin-bottom: 2rem;
             position: sticky;
             top: 0;
             z-index: 99;
+            padding: 1rem 0;
+            margin-bottom: 2rem;
         }
 
         .nav-menu {
             display: flex;
             justify-content: center;
-            flex-wrap: nowrap;
+            flex-wrap: wrap;
             gap: 1rem;
             padding: 0 20px;
-            overflow-x: auto;
         }
 
         .nav-link {
@@ -128,7 +126,6 @@
             text-decoration: none;
             color: var(--gray);
             font-weight: 500;
-            white-space: nowrap;
             transition: var(--transition);
         }
 
@@ -140,7 +137,7 @@
         /* Section Styles */
         section {
             margin: 4rem 0;
-            scroll-margin-top: 150px;
+            scroll-margin-top: 80px;
         }
 
         .section-card {
@@ -662,12 +659,12 @@
             background: #475569;
         }
 
-        .next-btn, .submit-quiz-btn {
+        .next-btn {
             background: var(--primary);
             color: white;
         }
 
-        .next-btn:hover, .submit-quiz-btn:hover {
+        .next-btn:hover {
             background: var(--primary-dark);
         }
 
@@ -683,6 +680,11 @@
             margin: 2rem auto 0;
             transition: var(--transition);
             display: none;
+        }
+
+        .submit-quiz-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
         }
 
         .results-container {
@@ -1031,10 +1033,6 @@
                 flex-direction: column;
                 gap: 1rem;
             }
-            
-            .nav-menu {
-                padding: 0 10px;
-            }
         }
 
         @media (max-width: 480px) {
@@ -1064,7 +1062,7 @@
                 <p class="header-subtitle">Comércio – Evolução e Modelos Organizacionais</p>
                 <p class="header-info">Formador: José Cardoso Teixeira | IEFP Viseu – Portugal | Grupo N°5: André, Bruno, Paulo</p>
                 <div class="flex justify-center gap-4">
-                    <a href="MANUAL-ufcd-0372.pdf" id="downloadBtn" class="download-btn" target="_blank">
+                    <a href="MANUALufcd0372.pdf" id="downloadBtn" class="download-btn" download>
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
                             <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
                             <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
@@ -1076,7 +1074,7 @@
         </div>
     </header>
 
-    <!-- Navigation Menu - Extended in one line -->
+    <!-- Navigation Menu -->
     <div class="nav-container">
         <div class="container">
             <div class="nav-menu">
@@ -1523,7 +1521,7 @@
                     
                     <div class="study-reminder" id="studyReminder">
                         <h3>Baixe o PDF com o UFCD 0372 para poder responder corretamente e aprender!</h3>
-                        <a href="MANUAL-ufcd-0372.pdf" class="download-btn" download>
+                        <a href="MANUALufcd0372.pdf" class="download-btn" download>
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
                                 <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
                                 <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
@@ -1537,38 +1535,86 @@
             </div>
         </section>
 
-        <!-- Email Form Section -->
-        <section id="contacto">
-            <div class="form-section">
-                <h2 class="form-title">Envie este Material por Email</h2>
-                <p class="form-subtitle">Preencha o formulário abaixo para receber este conteúdo no seu email.</p>
-                
-                <form id="emailForm">
-                    <div class="form-group">
-                        <label for="email" class="form-label">Seu Email *</label>
-                        <input type="email" id="email" name="email" class="form-control" required placeholder="seuemail@exemplo.com">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="subject" class="form-label">Assunto *</label>
-                        <input type="text" id="subject" name="subject" class="form-control" required placeholder="Material do Curso UFCD 0372">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="message" class="form-label">Mensagem *</label>
-                        <textarea id="message" name="message" class="form-control" required placeholder="Adicione uma mensagem personalizada..."></textarea>
-                    </div>
-                    
-                    <div id="formStatus"></div>
-                    <div id="successBanner" class="success-banner">
-                        <h3>Mensagem enviada com sucesso!</h3>
-                        <p>Seremos breves em responder às suas questões.</p>
-                    </div>
-                    
-                    <button type="submit" id="submitBtn" class="submit-btn">Enviar Material por Email</button>
-                </form>
-            </div>
-        </section>
+       <!-- Email Form Section -->
+<section id="contacto">
+  <div class="form-section">
+    <h2 class="form-title">Envie este Material por Email</h2>
+    <p class="form-subtitle">Preencha o formulário abaixo para receber este conteúdo no seu email.</p>
+    
+    <!-- Ligação ao Formspree -->
+    <form id="emailForm" action="https://formspree.io/f/movnrrzj" method="POST">
+      <div class="form-group">
+        <label for="email" class="form-label">Seu Email *</label>
+        <input type="email" id="email" name="email" class="form-control" required placeholder="seuemail@exemplo.com">
+      </div>
+      
+      <div class="form-group">
+        <label for="subject" class="form-label">Assunto *</label>
+        <input type="text" id="subject" name="subject" class="form-control" required placeholder="Material do Curso UFCD 0372">
+      </div>
+      
+      <div class="form-group">
+        <label for="message" class="form-label">Mensagem *</label>
+        <textarea id="message" name="message" class="form-control" required placeholder="Adicione uma mensagem personalizada..."></textarea>
+      </div>
+      
+      <!-- Banners de feedback -->
+      <div id="formStatus"></div>
+      <div id="successBanner" class="alert alert-success" style="display:none;">
+        <h3>Mensagem enviada com sucesso!</h3>
+        <p>Verifique sua caixa de entrada, responderemos em breve.</p>
+      </div>
+      <div id="errorBanner" class="alert alert-error" style="display:none;">
+        <h3>Erro ao enviar mensagem.</h3>
+        <p>Tente novamente mais tarde.</p>
+      </div>
+      
+      <button type="submit" id="submitBtn" class="submit-btn">Enviar Material por Email</button>
+    </form>
+  </div>
+</section>
+
+<script>
+  document.getElementById("emailForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const formData = new FormData(form);
+
+    const submitBtn = document.getElementById("submitBtn");
+    const successBanner = document.getElementById("successBanner");
+    const errorBanner = document.getElementById("errorBanner");
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Enviando...";
+    successBanner.style.display = "none";
+    errorBanner.style.display = "none";
+
+    try {
+      const response = await fetch(form.action, {
+        method: form.method,
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (response.ok) {
+        successBanner.style.display = "block";
+        form.reset();
+
+        setTimeout(() => {
+          successBanner.style.display = "none";
+        }, 5000);
+      } else {
+        errorBanner.style.display = "block";
+      }
+    } catch (err) {
+      errorBanner.style.display = "block";
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Enviar Material por Email";
+    }
+  });
+</script>
+
     </main>
 
     <footer>
@@ -1596,7 +1642,7 @@
                     const sectionTop = section.offsetTop;
                     const sectionHeight = section.clientHeight;
                     
-                    if (pageYOffset >= (sectionTop - 150)) {
+                    if (pageYOffset >= (sectionTop - 200)) {
                         currentSection = section.getAttribute('id');
                     }
                 });
@@ -1619,12 +1665,17 @@
                     const targetSection = document.querySelector(targetId);
                     
                     window.scrollTo({
-                        top: targetSection.offsetTop - 150,
+                        top: targetSection.offsetTop - 80,
                         behavior: 'smooth'
                     });
                 });
             });
             
+            // Download PDF functionality
+            document.getElementById('downloadBtn').addEventListener('click', function(e) {
+                alert('Iniciando download do material em PDF...');
+            });
+
             // Email form submission with actual email sending
             const form = document.getElementById('emailForm');
             const submitBtn = document.getElementById('submitBtn');
@@ -1650,7 +1701,7 @@
                 
                 // Create form data
                 const formData = new FormData();
-                formData.append('_to', 'aprendizagem.pt@gmail.com');
+                formData.append('_to', 'aprendizagem.pt@gmail.com'); // Changed to your email
                 formData.append('_subject', subject);
                 formData.append('email', email);
                 formData.append('message', message);
@@ -1934,15 +1985,6 @@
             });
             
             nextBtn.addEventListener('click', function() {
-                // Check if user has answered the current question
-                const currentQuestionElement = questions[currentQuestion];
-                const selectedOption = currentQuestionElement.querySelector('.option.selected');
-                
-                if (!selectedOption) {
-                    alert('Por favor, selecione uma resposta antes de prosseguir.');
-                    return;
-                }
-                
                 if (currentQuestion < questions.length - 1) {
                     showQuestion(currentQuestion + 1);
                 }
@@ -1950,15 +1992,6 @@
             
             // Submit quiz
             submitQuizBtn.addEventListener('click', function() {
-                // Check if user has answered the current question
-                const currentQuestionElement = questions[currentQuestion];
-                const selectedOption = currentQuestionElement.querySelector('.option.selected');
-                
-                if (!selectedOption) {
-                    alert('Por favor, selecione uma resposta antes de finalizar o quiz.');
-                    return;
-                }
-                
                 endQuiz();
             });
             
