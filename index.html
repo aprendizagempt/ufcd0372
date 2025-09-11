@@ -20,11 +20,13 @@
             --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
             --transition: all 0.3s ease;
         }
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
@@ -33,11 +35,13 @@
             min-height: 100vh;
             scroll-behavior: smooth;
         }
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 20px;
         }
+
         /* Header Styles */
         header {
             background: white;
@@ -47,6 +51,7 @@
             z-index: 100;
             margin-bottom: 0;
         }
+
         .header-content {
             display: flex;
             flex-direction: column;
@@ -54,22 +59,26 @@
             text-align: center;
             margin-bottom: 1rem;
         }
+
         .header-title {
             font-size: 2.5rem;
             font-weight: 700;
             color: var(--dark);
             margin-bottom: 0.5rem;
         }
+
         .header-subtitle {
             font-size: 1.25rem;
             color: var(--gray);
             margin-bottom: 1rem;
         }
+
         .header-info {
             font-size: 0.875rem;
             color: var(--gray);
             margin-bottom: 1.5rem;
         }
+
         .download-btn {
             background: linear-gradient(90deg, var(--primary), var(--primary-dark));
             color: white;
@@ -86,12 +95,14 @@
             cursor: pointer;
             margin: 0.5rem;
         }
+
         .download-btn:hover {
             transform: translateY(-2px);
             box-shadow: var(--shadow-lg);
             background: linear-gradient(90deg, var(--primary-dark), #1e40af);
         }
-        /* Navigation Menu */
+
+        /* Navigation Menu - Extended in one line */
         .nav-container {
             background: white;
             box-shadow: var(--shadow);
@@ -101,6 +112,7 @@
             top: 0;
             z-index: 99;
         }
+
         .nav-menu {
             display: flex;
             justify-content: center;
@@ -109,6 +121,7 @@
             padding: 0 20px;
             overflow-x: auto;
         }
+
         .nav-link {
             padding: 0.5rem 1rem;
             border-radius: 0.5rem;
@@ -118,15 +131,18 @@
             white-space: nowrap;
             transition: var(--transition);
         }
+
         .nav-link:hover, .nav-link.active {
             background: var(--primary);
             color: white;
         }
+
         /* Section Styles */
         section {
             margin: 4rem 0;
             scroll-margin-top: 150px;
         }
+
         .section-card {
             background: white;
             border-radius: 1rem;
@@ -134,6 +150,7 @@
             overflow: hidden;
             margin-bottom: 2rem;
         }
+
         .section-header {
             position: relative;
             height: 300px;
@@ -143,6 +160,7 @@
             align-items: flex-end;
             padding: 2rem;
         }
+
         .section-header::before {
             content: '';
             position: absolute;
@@ -152,6 +170,7 @@
             bottom: 0;
             background: linear-gradient(0deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 100%);
         }
+
         .section-title {
             font-size: 2rem;
             font-weight: 700;
@@ -160,31 +179,38 @@
             z-index: 1;
             margin-bottom: 0.5rem;
         }
+
         .section-subtitle {
             font-size: 1.125rem;
             color: rgba(255, 255, 255, 0.9);
             position: relative;
             z-index: 1;
         }
+
         .section-content {
             padding: 2rem;
         }
+
         .grid {
             display: grid;
             gap: 2rem;
         }
+
         .grid-cols-2 {
             grid-template-columns: repeat(2, 1fr);
         }
+
         .grid-cols-3 {
             grid-template-columns: repeat(3, 1fr);
         }
+
         @media (max-width: 768px) {
             .grid-cols-2,
             .grid-cols-3 {
                 grid-template-columns: 1fr;
             }
         }
+
         /* Content Styles */
         h3 {
             font-size: 1.5rem;
@@ -192,10 +218,12 @@
             color: var(--dark);
             margin-bottom: 1rem;
         }
+
         p {
             margin-bottom: 1rem;
             color: var(--gray);
         }
+
         .highlight-box {
             background: #dbeafe;
             border-left: 4px solid var(--primary);
@@ -203,6 +231,7 @@
             border-radius: 0 0.5rem 0.5rem 0;
             margin: 1.5rem 0;
         }
+
         .phase-card {
             background: linear-gradient(135deg, #fef3c7, #fde68a);
             padding: 1.5rem;
@@ -210,14 +239,17 @@
             border: 1px solid #fcd34d;
             margin-bottom: 1rem;
         }
+
         .phase-card:nth-child(2) {
             background: linear-gradient(135deg, #dcfce7, #bbf7d0);
             border-color: #86efac;
         }
+
         .phase-card:nth-child(3) {
             background: linear-gradient(135deg, #fee2e2, #fecaca);
             border-color: #fca5a5;
         }
+
         .timeline-item {
             background: var(--light);
             padding: 1.5rem;
@@ -225,10 +257,12 @@
             border: 1px solid var(--light-gray);
             transition: var(--transition);
         }
+
         .timeline-item:hover {
             transform: translateY(-2px);
             box-shadow: var(--shadow);
         }
+
         .timeline-year {
             width: 48px;
             height: 48px;
@@ -241,6 +275,7 @@
             font-weight: 700;
             margin-bottom: 1rem;
         }
+
         .stat-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -250,33 +285,40 @@
             border-radius: 0.75rem;
             border: 1px solid #93c5fd;
         }
+
         .stat-item {
             text-align: center;
         }
+
         .stat-label {
             font-weight: 600;
             color: var(--primary-dark);
             margin-bottom: 0.5rem;
         }
+
         .stat-value {
             font-size: 1.25rem;
             font-weight: 700;
             color: var(--dark);
         }
+
         .trend-card {
             background: linear-gradient(135deg, #dcfce7, #bbf7d0);
             padding: 1.5rem;
             border-radius: 0.75rem;
             border: 1px solid #86efac;
         }
+
         .trend-card:nth-child(2) {
             background: linear-gradient(135deg, #ede9fe, #ddd6fe);
             border-color: #c4b5fd;
         }
+
         .trend-card:nth-child(3) {
             background: linear-gradient(135deg, #ffedd5, #fed7aa);
             border-color: #fdba74;
         }
+
         .market-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -286,9 +328,11 @@
             border-radius: 0.75rem;
             border: 1px solid var(--light-gray);
         }
+
         .market-item {
             text-align: center;
         }
+
         .market-icon {
             width: 64px;
             height: 64px;
@@ -301,20 +345,25 @@
             margin: 0 auto 1rem;
             font-size: 1.5rem;
         }
+
         .market-item:nth-child(2) .market-icon {
             background: var(--secondary);
         }
+
         .market-item:nth-child(3) .market-icon {
             background: var(--accent);
         }
+
         .market-item:nth-child(4) .market-icon {
             background: var(--danger);
         }
+
         .market-title {
             font-weight: 600;
             color: var(--dark);
             margin-bottom: 0.5rem;
         }
+
         /* Form Styles */
         .form-section {
             background: white;
@@ -323,6 +372,7 @@
             padding: 2rem;
             margin: 3rem 0;
         }
+
         .form-title {
             text-align: center;
             font-size: 2rem;
@@ -330,20 +380,24 @@
             color: var(--dark);
             margin-bottom: 1rem;
         }
+
         .form-subtitle {
             text-align: center;
             color: var(--gray);
             margin-bottom: 2rem;
         }
+
         .form-group {
             margin-bottom: 1.5rem;
         }
+
         .form-label {
             display: block;
             font-weight: 600;
             color: var(--dark);
             margin-bottom: 0.5rem;
         }
+
         .form-control {
             width: 100%;
             padding: 0.75rem;
@@ -352,15 +406,18 @@
             font-size: 1rem;
             transition: var(--transition);
         }
+
         .form-control:focus {
             outline: none;
             border-color: var(--primary);
             box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
         }
+
         textarea.form-control {
             min-height: 120px;
             resize: vertical;
         }
+
         .submit-btn {
             background: linear-gradient(90deg, var(--primary), var(--primary-dark));
             color: white;
@@ -373,15 +430,18 @@
             margin: 0 auto;
             transition: var(--transition);
         }
+
         .submit-btn:hover {
             transform: translateY(-2px);
             box-shadow: var(--shadow);
         }
+
         .submit-btn:disabled {
             opacity: 0.7;
             cursor: not-allowed;
             transform: none;
         }
+
         .alert {
             padding: 1rem;
             border-radius: 0.5rem;
@@ -389,16 +449,19 @@
             text-align: center;
             font-weight: 500;
         }
+
         .alert-success {
             background: #dcfce7;
             color: #166534;
             border: 1px solid #86efac;
         }
+
         .alert-error {
             background: #fee2e2;
             color: #991b1b;
             border: 1px solid #fca5a5;
         }
+
         /* Quiz Styles */
         .quiz-section {
             background: white;
@@ -408,6 +471,7 @@
             margin: 3rem 0;
             position: relative;
         }
+
         .quiz-title {
             text-align: center;
             font-size: 2rem;
@@ -416,6 +480,7 @@
             margin-bottom: 2rem;
             position: relative;
         }
+
         .quiz-title::after {
             content: '';
             display: block;
@@ -425,6 +490,7 @@
             margin: 0.5rem auto;
             border-radius: 2px;
         }
+
         .start-quiz-container {
             text-align: center;
             padding: 3rem 1rem;
@@ -435,6 +501,7 @@
             position: relative;
             overflow: hidden;
         }
+
         .start-quiz-btn {
             background: linear-gradient(90deg, var(--primary), var(--primary-dark));
             color: white;
@@ -450,6 +517,7 @@
             animation: pulse 2s infinite;
             box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
         }
+
         @keyframes pulse {
             0% {
                 box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
@@ -461,10 +529,12 @@
                 box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
             }
         }
+
         .start-quiz-btn:hover {
             transform: translateY(-2px);
             box-shadow: var(--shadow-lg);
         }
+
         .timer-container {
             text-align: center;
             margin-bottom: 1.5rem;
@@ -474,16 +544,19 @@
             border: 2px solid #ef4444;
             display: none;
         }
+
         .timer-label {
             font-weight: 600;
             color: #dc2626;
             margin-bottom: 0.5rem;
         }
+
         .timer {
             font-size: 2.5rem;
             font-weight: 700;
             color: #dc2626;
         }
+
         .quiz-question {
             background: var(--light);
             padding: 1.5rem;
@@ -492,20 +565,24 @@
             border-left: 4px solid var(--primary);
             display: none;
         }
+
         .quiz-question.active {
             display: block;
         }
+
         .question-text {
             font-size: 1.1rem;
             font-weight: 600;
             color: var(--dark);
             margin-bottom: 1rem;
         }
+
         .options-container {
             display: grid;
             grid-template-columns: 1fr;
             gap: 0.75rem;
         }
+
         .option {
             padding: 0.75rem 1rem;
             background: white;
@@ -515,49 +592,58 @@
             transition: var(--transition);
             font-size: 1rem;
         }
+
         .option:hover {
             border-color: var(--primary);
             background: #f0f9ff;
         }
+
         .option.selected {
             border-color: var(--primary);
             background: #dbeafe;
             font-weight: 600;
         }
+
         .option.correct {
             border-color: var(--secondary);
             background: #dcfce7;
             color: var(--secondary);
             font-weight: 600;
         }
+
         .option.incorrect {
             border-color: var(--danger);
             background: #fee2e2;
             color: var(--danger);
             font-weight: 600;
         }
+
         .feedback {
             margin-top: 1rem;
             padding: 1rem;
             border-radius: 0.5rem;
             display: none;
         }
+
         .feedback.correct {
             background: #dcfce7;
             color: #166534;
             border: 1px solid #86efac;
         }
+
         .feedback.incorrect {
             background: #fee2e2;
             color: #991b1b;
             border: 1px solid #fca5a5;
         }
+
         .quiz-controls {
             display: flex;
             justify-content: space-between;
             margin-top: 2rem;
             display: none;
         }
+
         .quiz-btn {
             padding: 0.75rem 1.5rem;
             border-radius: 0.5rem;
@@ -566,20 +652,25 @@
             cursor: pointer;
             transition: var(--transition);
         }
+
         .prev-btn {
             background: var(--gray);
             color: white;
         }
+
         .prev-btn:hover {
             background: #475569;
         }
+
         .next-btn, .submit-quiz-btn {
             background: var(--primary);
             color: white;
         }
+
         .next-btn:hover, .submit-quiz-btn:hover {
             background: var(--primary-dark);
         }
+
         .submit-quiz-btn {
             background: linear-gradient(90deg, var(--secondary), #047857);
             color: white;
@@ -593,6 +684,7 @@
             transition: var(--transition);
             display: none;
         }
+
         .results-container {
             background: var(--light);
             padding: 2rem;
@@ -601,6 +693,7 @@
             margin-top: 2rem;
             display: none;
         }
+
         .failed-banner {
             background: #fee2e2;
             padding: 2rem;
@@ -609,32 +702,38 @@
             margin-bottom: 2rem;
             text-align: center;
         }
+
         .failed-banner h1 {
             color: #dc2626;
             font-size: 2.5rem;
             margin-bottom: 1rem;
         }
+
         .failed-banner h2 {
             color: #991b1b;
             font-size: 1.5rem;
             margin-bottom: 1rem;
         }
+
         .results-title {
             font-size: 1.5rem;
             font-weight: 700;
             color: var(--dark);
             margin-bottom: 1rem;
         }
+
         .score {
             font-size: 3rem;
             font-weight: 700;
             color: var(--primary);
             margin: 1rem 0;
         }
+
         .score-text {
             font-size: 1.25rem;
             margin-bottom: 1.5rem;
         }
+
         .result-message {
             font-size: 1.25rem;
             font-weight: 600;
@@ -642,16 +741,19 @@
             padding: 1rem;
             border-radius: 0.5rem;
         }
+
         .passed {
             background: #dcfce7;
             color: #166534;
             border: 1px solid #86efac;
         }
+
         .failed {
             background: #fee2e2;
             color: #991b1b;
             border: 1px solid #fca5a5;
         }
+
         .answers-summary {
             margin: 2rem 0;
             text-align: left;
@@ -660,6 +762,7 @@
             border-radius: 0.75rem;
             box-shadow: var(--shadow);
         }
+
         .answer-item {
             padding: 0.75rem;
             margin-bottom: 0.5rem;
@@ -668,22 +771,26 @@
             flex-direction: column;
             gap: 0.5rem;
         }
+
         .answer-correct {
             background: #dcfce7;
             color: #166534;
             border-left: 4px solid #16a34a;
         }
+
         .answer-incorrect {
             background: #fee2e2;
             color: #991b1b;
             border-left: 4px solid #dc2626;
         }
+
         .answer-number {
             font-weight: 700;
             margin-right: 0.5rem;
             min-width: 24px;
             text-align: center;
         }
+
         .correct-answer {
             background: #dcfce7;
             color: #166534;
@@ -692,6 +799,7 @@
             font-weight: 600;
             margin-top: 0.5rem;
         }
+
         .incorrect-answer {
             background: #fee2e2;
             color: #991b1b;
@@ -700,6 +808,7 @@
             font-weight: 600;
             margin-top: 0.5rem;
         }
+
         .restart-btn {
             background: var(--primary);
             color: white;
@@ -711,10 +820,12 @@
             transition: var(--transition);
             margin-top: 1rem;
         }
+
         .restart-btn:hover {
             background: var(--primary-dark);
             transform: translateY(-2px);
         }
+
         .study-reminder {
             background: #f0fdf4;
             padding: 1.5rem;
@@ -724,6 +835,7 @@
             text-align: center;
             display: none;
         }
+
         .study-reminder h3 {
             color: #059669;
             margin-bottom: 1rem;
@@ -732,14 +844,17 @@
             font-size: 1.5rem;
             animation: typewriter 4s steps(44) 1s 1 normal both, blinkTextCursor 500ms steps(44) infinite normal;
         }
+
         @keyframes typewriter {
             from { width: 0; }
             to { width: 100%; }
         }
+
         @keyframes blinkTextCursor {
             from { border-right-color: rgba(5, 150, 105, 0.75); }
             to { border-right-color: transparent; }
         }
+
         .neon-text {
             color: #059669;
             text-shadow: 
@@ -753,6 +868,7 @@
             margin: 1rem 0;
             animation: neonPulse 1.5s ease-in-out infinite alternate;
         }
+
         @keyframes neonPulse {
             from {
                 text-shadow: 
@@ -770,6 +886,7 @@
                     0 0 120px #059669;
             }
         }
+
         .success-banner {
             background: #dcfce7;
             padding: 1.5rem;
@@ -779,11 +896,13 @@
             text-align: center;
             display: none;
         }
+
         .success-banner h3 {
             color: #059669;
             font-size: 1.25rem;
             margin-bottom: 0.5rem;
         }
+
         /* Footer Styles */
         footer {
             background: var(--dark);
@@ -793,66 +912,84 @@
             margin-top: 3rem;
             margin-bottom: 2rem;
         }
+
         .footer-content {
             text-align: center;
         }
+
         .footer-title {
             color: rgba(255, 255, 255, 0.9);
             margin-bottom: 0.5rem;
         }
+
         .footer-info {
             color: rgba(255, 255, 255, 0.7);
             font-size: 0.875rem;
             margin-bottom: 1.5rem;
         }
+
         .footer-copyright {
             color: rgba(255, 255, 255, 0.5);
             font-size: 0.75rem;
             padding-top: 1rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
         }
+
         /* Utility Classes */
         .text-center {
             text-align: center;
         }
+
         .mb-4 {
             margin-bottom: 1rem;
         }
+
         .mb-8 {
             margin-bottom: 2rem;
         }
+
         .flex {
             display: flex;
         }
+
         .items-center {
             align-items: center;
         }
+
         .justify-center {
             justify-content: center;
         }
+
         .gap-4 {
             gap: 1rem;
         }
+
         .mt-4 {
             margin-top: 1rem;
         }
+
         .mt-8 {
             margin-top: 2rem;
         }
+
         .text-sm {
             font-size: 0.875rem;
         }
+
         .font-semibold {
             font-weight: 600;
         }
+
         .font-bold {
             font-weight: 700;
         }
+
         .loading {
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
         }
+
         .spinner {
             width: 20px;
             height: 20px;
@@ -861,46 +998,58 @@
             border-radius: 50%;
             animation: spin 1s linear infinite;
         }
+
         @keyframes spin {
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
+
         /* Responsive Styles */
         @media (max-width: 768px) {
             .header-title {
                 font-size: 2rem;
             }
+
             .section-header {
                 height: 250px;
                 padding: 1.5rem;
             }
+
             .section-title {
                 font-size: 1.75rem;
             }
+
             .market-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
+
             .stat-grid {
                 grid-template-columns: 1fr;
             }
+
             .quiz-controls {
                 flex-direction: column;
                 gap: 1rem;
             }
+            
             .nav-menu {
                 padding: 0 10px;
             }
         }
+
         @media (max-width: 480px) {
             .container {
                 padding: 0 15px;
             }
+
             .header-content {
                 padding: 0 15px;
             }
+
             .section-content {
                 padding: 1.5rem;
             }
+
             .market-grid {
                 grid-template-columns: 1fr;
             }
@@ -915,7 +1064,7 @@
                 <p class="header-subtitle">Comércio – Evolução e Modelos Organizacionais</p>
                 <p class="header-info">Formador: José Cardoso Teixeira | IEFP Viseu – Portugal | Grupo N°5: André, Bruno, Paulo</p>
                 <div class="flex justify-center gap-4">
-                    <a href="MANUALufcd0372.pdf" id="downloadBtn" class="download-btn" target="_blank">
+                    <a href="MANUAL-ufcd-0372.pdf" id="downloadBtn" class="download-btn" target="_blank">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
                             <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
                             <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
@@ -927,7 +1076,7 @@
         </div>
     </header>
 
-    <!-- Navigation Menu -->
+    <!-- Navigation Menu - Extended in one line -->
     <div class="nav-container">
         <div class="container">
             <div class="nav-menu">
@@ -945,7 +1094,7 @@
         <!-- Section 1: Sector do Comércio -->
         <section id="sector-comercio">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/1e40af/ffffff?text=História+do+Comércio');">
+                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/1e40af/ffffff?text=História+do+Comércio');">
                     <h2 class="section-title">1. Sector do Comércio</h2>
                     <p class="section-subtitle">Uma jornada pela evolução do comércio ao longo da história</p>
                 </div>
@@ -982,7 +1131,7 @@
         <!-- Section 2: Evolução em Portugal -->
         <section id="evolucao-portugal">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/059669/ffffff?text=Evolução+do+Comércio+em+Portugal');">
+                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/059669/ffffff?text=Evolução+do+Comércio+em+Portugal');">
                     <h2 class="section-title">Evolução Recente em Portugal</h2>
                     <p class="section-subtitle">A modernização do comércio português e seus marcos históricos</p>
                 </div>
@@ -1004,6 +1153,7 @@
                             <p>Entrada dos hard discounters alemães com a chegada da Lidl, diversificando ainda mais o panorama comercial português.</p>
                         </div>
                     </div>
+                    
                     <div class="highlight-box">
                         <h3>Principais Grupos de Distribuição</h3>
                         <div class="grid grid-cols-2">
@@ -1024,7 +1174,7 @@
         <!-- Section 3: Caracterização Atual -->
         <section id="caracterizacao-sector">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/7c3aed/ffffff?text=Caracterização+do+Sector');">
+                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/7c3aed/ffffff?text=Caracterização+do+Sector');">
                     <h2 class="section-title">1.2 Caracterização do Sector</h2>
                     <p class="section-subtitle">Dados atuais e tendências do comércio em Portugal e na Europa</p>
                 </div>
@@ -1060,6 +1210,7 @@
                                     <div class="stat-value">3.031</div>
                                 </div>
                             </div>
+                            
                             <div class="mt-4">
                                 <h4>Distribuição Regional</h4>
                                 <div style="display: flex; justify-content: space-between; margin: 0.5rem 0;">
@@ -1077,6 +1228,7 @@
                             </div>
                         </div>
                     </div>
+                    
                     <div class="mt-8">
                         <h3>1.2.3 Tendências de Evolução</h3>
                         <div class="grid grid-cols-3 gap-4">
@@ -1101,7 +1253,7 @@
         <!-- Section 4: Modelos Organizacionais -->
         <section id="modelos-organizacionais">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/dc2626/ffffff?text=Modelos+Organizacionais');">
+                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/dc2626/ffffff?text=Modelos+Organizacionais');">
                     <h2 class="section-title">2. Modelos Organizacionais</h2>
                     <p class="section-subtitle">Estruturas, estratégias e mercados no sector do comércio</p>
                 </div>
@@ -1110,18 +1262,22 @@
                         <div>
                             <h3>2.1.1 Estruturas</h3>
                             <p>A heterogeneidade do comércio origina a coexistência no sector de vários modelos de organização, desde estruturas simples até modelos complexos e evoluídos.</p>
+                            
                             <div class="highlight-box" style="margin: 1rem 0;">
                                 <h4>Estruturas Simples</h4>
                                 <p>Caracterizadas por um reduzido número de níveis hierárquicos (normalmente dois), com todas as decisões centralizadas no empresário.</p>
                             </div>
+                            
                             <div class="highlight-box">
                                 <h4>Estruturas Funcionais Evoluídas</h4>
                                 <p>Caracterizadas por estruturas extremamente hierarquizadas, com grande diferenciação de funções e separação em departamentos próprios.</p>
                             </div>
                         </div>
+                        
                         <div>
                             <h3>2.1.2 Estratégias</h3>
                             <p>As empresas comerciais diferenciam-se no mercado através de estratégias de mercado, comercial, crescimento e método de venda.</p>
+                            
                             <ul style="padding-left: 1.5rem; margin: 1rem 0;">
                                 <li style="margin-bottom: 0.5rem; display: flex; align-items: flex-start;">
                                     <span style="width: 12px; height: 12px; background: #f59e0b; border-radius: 50%; margin-right: 0.75rem; margin-top: 0.3rem; flex-shrink: 0;"></span>
@@ -1147,6 +1303,7 @@
                             </ul>
                         </div>
                     </div>
+                    
                     <div class="mt-8">
                         <h3>2.1.3 Mercados</h3>
                         <div class="market-grid">
@@ -1197,39 +1354,176 @@
             <div class="quiz-section">
                 <h2 class="quiz-title">Quiz: Teste seus Conhecimentos</h2>
                 <p class="text-center mb-4">Você precisa acertar pelo menos 7 de 10 perguntas para ser aprovado. Tempo limite: 3 minutos!</p>
+                
                 <div id="startQuizContainer" class="start-quiz-container">
                     <h3>Prepare-se para o Quiz!</h3>
                     <p>Clique no botão abaixo para começar. O cronômetro de 3 minutos começará a contar assim que você iniciar.</p>
                     <button id="startQuizBtn" class="start-quiz-btn">Começar Quiz</button>
                 </div>
+                
                 <div id="quizTimerContainer" class="timer-container">
                     <div class="timer-label">Tempo Restante:</div>
                     <div class="timer" id="quizTimer">03:00</div>
                 </div>
+                
                 <div id="quizContainer" style="display: none;">
-                    <!-- Questions will be dynamically generated here -->
+                    <!-- Question 1 -->
+                    <div class="quiz-question" id="question1">
+                        <div class="question-text">1. Segundo a Teoria da Roda do Comércio, quais são as três fases sucessivas do ciclo evolutivo do comércio?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Introdução, Crescimento, Maturidade</div>
+                            <div class="option" data-correct="true">B) Fase inicial, Fase de desenvolvimento, Fase de vulnerabilidade</div>
+                            <div class="option" data-correct="false">C) Inovação, Expansão, Consolidação</div>
+                            <div class="option" data-correct="false">D) Lançamento, Competição, Estabilização</div>
+                        </div>
+                        <div class="feedback correct">Correto! A Teoria da Roda do Comércio sustenta que o processo passa por três estágios sucessivos: Fase inicial, Fase de desenvolvimento e Fase de vulnerabilidade.</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: B) Fase inicial, Fase de desenvolvimento, Fase de vulnerabilidade.</div>
+                    </div>
+                    
+                    <!-- Question 2 -->
+                    <div class="quiz-question" id="question2">
+                        <div class="question-text">2. Em que ano foi inaugurado o primeiro hipermercado de segunda geração em Portugal (Continente de Matosinhos)?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) 1970</div>
+                            <div class="option" data-correct="true">B) 1985</div>
+                            <div class="option" data-correct="false">C) 1991</div>
+                            <div class="option" data-correct="false">D) 1995</div>
+                        </div>
+                        <div class="feedback correct">Correto! O ano de 1985 tornou-se um marco histórico com a abertura do primeiro hipermercado de segunda geração (Continente de Matosinhos).</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: B) 1985.</div>
+                    </div>
+                    
+                    <!-- Question 3 -->
+                    <div class="quiz-question" id="question3">
+                        <div class="question-text">3. Segundo dados do INE (2009), qual era o volume de negócios gerado pelo sector do Comércio em Portugal?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) 85.247 milhões de euros</div>
+                            <div class="option" data-correct="true">B) 127.481 milhões de euros</div>
+                            <div class="option" data-correct="false">C) 215.632 milhões de euros</div>
+                            <div class="option" data-correct="false">D) 98.765 milhões de euros</div>
+                        </div>
+                        <div class="feedback correct">Correto! Em 2009, o sector do Comércio gerava um Volume de Negócios de 127.481 milhões de euros.</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: B) 127.481 milhões de euros.</div>
+                    </div>
+                    
+                    <!-- Question 4 -->
+                    <div class="quiz-question" id="question4">
+                        <div class="question-text">4. Qual das seguintes características NÃO é típica do comércio europeu, segundo o material estudado?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Predominância das micro empresas (92% das empresas do sector)</div>
+                            <div class="option" data-correct="false">B) Diferenças geográficas muito acentuadas entre o Norte e o Sul</div>
+                            <div class="option" data-correct="true">C) Fácil adaptação ao comércio electrónico</div>
+                            <div class="option" data-correct="false">D) Processo de concentração quer a nível de grosso quer de retalho</div>
+                        </div>
+                        <div class="feedback correct">Correto! O material destaca que uma das características do comércio europeu é a "Difícil adaptação ao comércio electrónico".</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: C) Fácil adaptação ao comércio electrónico.</div>
+                    </div>
+                    
+                    <!-- Question 5 -->
+                    <div class="quiz-question" id="question5">
+                        <div class="question-text">5. Na fase de vulnerabilidade da Teoria da Roda do Comércio, o que acontece com o formato comercial?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Aumenta rapidamente sua quota de mercado</div>
+                            <div class="option" data-correct="false">B) Reduz drasticamente seus preços para atrair mais clientes</div>
+                            <div class="option" data-correct="true">C) Aproxima-se da saturação e os operadores tendem a diversificar ainda mais a oferta</div>
+                            <div class="option" data-correct="false">D) Transforma-se completamente em um novo formato sem relação com o anterior</div>
+                        </div>
+                        <div class="feedback correct">Correto! Na fase de vulnerabilidade, o formato vai-se gradualmente aproximando da saturação e, perante a diminuição do crescimento, os operadores tendem a diversificar ainda mais a oferta.</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: C) Aproxima-se da saturação e os operadores tendem a diversificar ainda mais a oferta.</div>
+                    </div>
+                    
+                    <!-- Question 6 -->
+                    <div class="quiz-question" id="question6">
+                        <div class="question-text">6. Qual das seguintes empresas NÃO é mencionada como um dos principais grupos de distribuição em Portugal?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Sonae</div>
+                            <div class="option" data-correct="false">B) Jerónimo Martins</div>
+                            <div class="option" data-correct="true">C) Auchan</div>
+                            <div class="option" data-correct="false">D) Supa (Pão-de-Açúcar)</div>
+                        </div>
+                        <div class="feedback correct">Correto! Embora a Auchan seja mencionada como operador estrangeiro que entrou em Portugal, os principais grupos de distribuição nacionais formados são a Sonae e a Jerónimo Martins.</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: C) Auchan.</div>
+                    </div>
+                    
+                    <!-- Question 7 -->
+                    <div class="quiz-question" id="question7">
+                        <div class="question-text">7. Em relação às estruturas organizacionais simples, qual das seguintes afirmações é VERDADEIRA?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Possuem múltiplos níveis hierárquicos e departamentos especializados</div>
+                            <div class="option" data-correct="true">B) Caracterizam-se por um reduzido número de níveis hierárquicos (normalmente dois)</div>
+                            <div class="option" data-correct="false">C) São típicas das grandes cadeias de distribuição modernas</div>
+                            <div class="option" data-correct="false">D) Têm uma forte tecnoestrutura constituída por vários departamentos especializados</div>
+                        </div>
+                        <div class="feedback correct">Correto! As estruturas simples na maioria das empresas de comércio caracterizam-se por um reduzido número de níveis hierárquicos (normalmente dois).</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: B) Caracterizam-se por um reduzido número de níveis hierárquicos (normalmente dois).</div>
+                    </div>
+                    
+                    <!-- Question 8 -->
+                    <div class="quiz-question" id="question8">
+                        <div class="question-text">8. Qual das seguintes tendências de evolução do comércio NÃO é mencionada no material?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Crescente valorização da componente serviço (qualidade no serviço de venda e pós-venda)</div>
+                            <div class="option" data-correct="false">B) Reforço dos valores da proximidade, comodidade, qualidade e serviço</div>
+                            <div class="option" data-correct="true">C) Redução do uso de tecnologias para manter a tradição do comércio</div>
+                            <div class="option" data-correct="false">D) Crescimento do hard discount, fruto da pressão de uma crise económica</div>
+                        </div>
+                        <div class="feedback correct">Correto! O material menciona a "Crescente utilização das novas tecnologias", não a redução do seu uso. As outras opções são tendências de evolução mencionadas.</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: C) Redução do uso de tecnologias para manter a tradição do comércio.</div>
+                    </div>
+                    
+                    <!-- Question 9 -->
+                    <div class="quiz-question" id="question9">
+                        <div class="question-text">9. Em relação à estratégia comercial dos hipermercados, qual das seguintes afirmações é CORRETA?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Baseiam-se principalmente em atendimento personalizado e produtos de luxo</div>
+                            <div class="option" data-correct="true">B) Centram sua atuação num sortido largo e profundo, vocacionando-se para a compra forte ou de abastecimento mensal</div>
+                            <div class="option" data-correct="false">C) Focalizam-se exclusivamente em produtos de marca própria com preços premium</div>
+                            <div class="option" data-correct="false">D) Priorizam a localização em centros históricos de cidades pequenas</div>
+                        </div>
+                        <div class="feedback correct">Correto! Os hipermercados centram a sua atuação num sortido largo e profundo, vocacionando-se para a chamada compra forte ou de abastecimento mensal.</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: B) Centram sua atuação num sortido largo e profundo, vocacionando-se para a compra forte ou de abastecimento mensal.</div>
+                    </div>
+                    
+                    <!-- Question 10 -->
+                    <div class="quiz-question" id="question10">
+                        <div class="question-text">10. Qual das seguintes alterações no mercado português NÃO é mencionada como impactando o setor do comércio?</div>
+                        <div class="options-container">
+                            <div class="option" data-correct="false">A) Aumento do poder de compra e alteração da estrutura de consumo</div>
+                            <div class="option" data-correct="false">B) Envelhecimento da população e melhor nível educacional e cultural</div>
+                            <div class="option" data-correct="false">C) Maior grau de motorização e equipamento do lar</div>
+                            <div class="option" data-correct="true">D) Redução da influência dos mass-media na formação das preferências de consumo</div>
+                        </div>
+                        <div class="feedback correct">Correto! O material menciona exatamente o oposto: "Numa generalização dos mass-média que, tornando facilmente acessível a toda a gente uma informação/publicidade sobre produtos, marcas e insígnias, tem repercussões numa maior homogeneização das necessidades".</div>
+                        <div class="feedback incorrect">Incorreto. A resposta correta é: D) Redução da influência dos mass-media na formação das preferências de consumo.</div>
+                    </div>
                 </div>
+                
                 <div class="quiz-controls" id="quizControls">
                     <button class="quiz-btn prev-btn" id="prevBtn" disabled>Anterior</button>
                     <button class="quiz-btn next-btn" id="nextBtn">Próxima</button>
                 </div>
+                
                 <button class="submit-quiz-btn" id="submitQuizBtn" style="display: none;">Finalizar Quiz e Ver Resultados</button>
+                
                 <div class="results-container" id="resultsContainer">
                     <div class="failed-banner" id="failedBanner" style="display: none;">
                         <h1>VOCÊ ESTÁ REPROVADO!</h1>
                         <h2>Consulte o seu Formador</h2>
                     </div>
+                    
                     <h3 class="results-title">Seu Resultado</h3>
                     <div class="score" id="score">0/10</div>
                     <p class="score-text" id="scoreText">Você acertou 0 de 10 perguntas.</p>
                     <div class="result-message" id="resultMessage"></div>
+                    
                     <div class="answers-summary" id="answersSummary">
                         <h4 class="font-bold mb-4">Detalhes das Respostas:</h4>
                         <!-- Answers will be dynamically inserted here -->
                     </div>
+                    
                     <div class="study-reminder" id="studyReminder">
                         <h3>Baixe o PDF com o UFCD 0372 para poder responder corretamente e aprender!</h3>
-                        <a href="MANUALufcd0372.pdf" class="download-btn" download>
+                        <a href="MANUAL-ufcd-0372.pdf" class="download-btn" download>
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
                                 <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
                                 <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
@@ -1237,6 +1531,7 @@
                             Download PDF UFCD 0372
                         </a>
                     </div>
+                    
                     <button class="restart-btn" id="restartBtn">Refazer Quiz</button>
                 </div>
             </div>
@@ -1248,8 +1543,7 @@
                 <h2 class="form-title">Envie este Material por Email</h2>
                 <p class="form-subtitle">Preencha o formulário abaixo para receber este conteúdo no seu email.</p>
                 
-                <!-- Ligação ao Formspree -->
-                <form id="emailForm" action="https://formspree.io/f/movnrrzj" method="POST">
+                <form id="emailForm">
                     <div class="form-group">
                         <label for="email" class="form-label">Seu Email *</label>
                         <input type="email" id="email" name="email" class="form-control" required placeholder="seuemail@exemplo.com">
@@ -1265,15 +1559,10 @@
                         <textarea id="message" name="message" class="form-control" required placeholder="Adicione uma mensagem personalizada..."></textarea>
                     </div>
                     
-                    <!-- Banners de feedback -->
                     <div id="formStatus"></div>
-                    <div id="successBanner" class="alert alert-success" style="display:none;">
+                    <div id="successBanner" class="success-banner">
                         <h3>Mensagem enviada com sucesso!</h3>
-                        <p>Verifique sua caixa de entrada, responderemos em breve.</p>
-                    </div>
-                    <div id="errorBanner" class="alert alert-error" style="display:none;">
-                        <h3>Erro ao enviar mensagem.</h3>
-                        <p>Tente novamente mais tarde.</p>
+                        <p>Seremos breves em responder às suas questões.</p>
                     </div>
                     
                     <button type="submit" id="submitBtn" class="submit-btn">Enviar Material por Email</button>
@@ -1302,13 +1591,16 @@
             
             function highlightNav() {
                 let currentSection = '';
+                
                 sections.forEach(section => {
                     const sectionTop = section.offsetTop;
                     const sectionHeight = section.clientHeight;
+                    
                     if (pageYOffset >= (sectionTop - 150)) {
                         currentSection = section.getAttribute('id');
                     }
                 });
+                
                 navLinks.forEach(link => {
                     link.classList.remove('active');
                     if (link.getAttribute('href').substring(1) === currentSection) {
@@ -1325,6 +1617,7 @@
                     e.preventDefault();
                     const targetId = this.getAttribute('href');
                     const targetSection = document.querySelector(targetId);
+                    
                     window.scrollTo({
                         top: targetSection.offsetTop - 150,
                         behavior: 'smooth'
@@ -1332,52 +1625,83 @@
                 });
             });
             
-            // Email form submission
+            // Email form submission with actual email sending
             const form = document.getElementById('emailForm');
             const submitBtn = document.getElementById('submitBtn');
+            const formStatus = document.getElementById('formStatus');
             const successBanner = document.getElementById('successBanner');
-            const errorBanner = document.getElementById('errorBanner');
-            
-            form.addEventListener('submit', async function(e) {
+
+            form.addEventListener('submit', function(e) {
                 e.preventDefault();
-                const formData = new FormData(form);
                 
+                // Validate required fields
+                const email = document.getElementById('email').value;
+                const subject = document.getElementById('subject').value;
+                const message = document.getElementById('message').value;
+                
+                if (!email || !subject || !message) {
+                    formStatus.innerHTML = '<div class="alert alert-error">Por favor, preencha todos os campos obrigatórios.</div>';
+                    return;
+                }
+                
+                // Disable button and show loading state
                 submitBtn.disabled = true;
-                submitBtn.textContent = "Enviando...";
-                successBanner.style.display = "none";
-                errorBanner.style.display = "none";
+                submitBtn.innerHTML = '<span class="loading"><span class="spinner"></span> Enviando...</span>';
                 
-                try {
-                    const response = await fetch(form.action, {
-                        method: form.method,
-                        body: formData,
-                        headers: { 'Accept': 'application/json' }
-                    });
+                // Create form data
+                const formData = new FormData();
+                formData.append('_to', 'aprendizagem.pt@gmail.com');
+                formData.append('_subject', subject);
+                formData.append('email', email);
+                formData.append('message', message);
+                
+                // Send email using FormSubmit
+                fetch('https://formsubmit.co/ajax/aprendizagem.pt@gmail.com', {
+                    method: 'POST',
+                    headers: {
+                        'Accept': 'application/json'
+                    },
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    // Reset button
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Enviar Material por Email';
                     
-                    if (response.ok) {
-                        successBanner.style.display = "block";
+                    if (data.success) {
+                        // Show success message
+                        successBanner.style.display = 'block';
+                        formStatus.innerHTML = '';
+                        
+                        // Clear form
                         form.reset();
                         
-                        setTimeout(() => {
-                            successBanner.style.display = "none";
+                        // Hide success message after 5 seconds
+                        setTimeout(function() {
+                            successBanner.style.display = 'none';
                         }, 5000);
                     } else {
-                        errorBanner.style.display = "block";
+                        formStatus.innerHTML = '<div class="alert alert-error">Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente.</div>';
                     }
-                } catch (err) {
-                    errorBanner.style.display = "block";
-                } finally {
+                })
+                .catch(error => {
+                    // Reset button
                     submitBtn.disabled = false;
-                    submitBtn.textContent = "Enviar Material por Email";
-                }
+                    submitBtn.textContent = 'Enviar Material por Email';
+                    
+                    formStatus.innerHTML = '<div class="alert alert-error">Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente.</div>';
+                    console.error('Error:', error);
+                });
             });
-            
+
             // Quiz functionality
             const startQuizContainer = document.getElementById('startQuizContainer');
             const startQuizBtn = document.getElementById('startQuizBtn');
             const quizTimerContainer = document.getElementById('quizTimerContainer');
             const quizContainer = document.getElementById('quizContainer');
             const quizControls = document.getElementById('quizControls');
+            const questions = document.querySelectorAll('.quiz-question');
             const prevBtn = document.getElementById('prevBtn');
             const nextBtn = document.getElementById('nextBtn');
             const submitQuizBtn = document.getElementById('submitQuizBtn');
@@ -1399,322 +1723,32 @@
             let quizExpired = false;
             let quizStarted = false;
             
-            // All possible quiz questions (20 questions to ensure variety)
-            const allQuestions = [
-                {
-                    question: "Segundo a Teoria da Roda do Comércio, quais são as três fases sucessivas do ciclo evolutivo do comércio?",
-                    options: [
-                        "Introdução, Crescimento, Maturidade",
-                        "Fase inicial, Fase de desenvolvimento, Fase de vulnerabilidade",
-                        "Inovação, Expansão, Consolidação",
-                        "Lançamento, Competição, Estabilização"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "A Teoria da Roda do Comércio sustenta que o processo passa por três estágios sucessivos: Fase inicial, Fase de desenvolvimento e Fase de vulnerabilidade."
-                },
-                {
-                    question: "Em que ano foi inaugurado o primeiro hipermercado de segunda geração em Portugal (Continente de Matosinhos)?",
-                    options: [
-                        "1970",
-                        "1985",
-                        "1991",
-                        "1995"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "O ano de 1985 tornou-se um marco histórico com a abertura do primeiro hipermercado de segunda geração (Continente de Matosinhos)."
-                },
-                {
-                    question: "Segundo dados do INE (2009), qual era o volume de negócios gerado pelo sector do Comércio em Portugal?",
-                    options: [
-                        "85.247 milhões de euros",
-                        "127.481 milhões de euros",
-                        "215.632 milhões de euros",
-                        "98.765 milhões de euros"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "Em 2009, o sector do Comércio gerava um Volume de Negócios de 127.481 milhões de euros."
-                },
-                {
-                    question: "Qual das seguintes características NÃO é típica do comércio europeu, segundo o material estudado?",
-                    options: [
-                        "Predominância das micro empresas (92% das empresas do sector)",
-                        "Diferenças geográficas muito acentuadas entre o Norte e o Sul",
-                        "Fácil adaptação ao comércio electrónico",
-                        "Processo de concentração quer a nível de grosso quer de retalho"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "O material destaca que uma das características do comércio europeu é a 'Difícil adaptação ao comércio electrónico'."
-                },
-                {
-                    question: "Na fase de vulnerabilidade da Teoria da Roda do Comércio, o que acontece com o formato comercial?",
-                    options: [
-                        "Aumenta rapidamente sua quota de mercado",
-                        "Reduz drasticamente seus preços para atrair mais clientes",
-                        "Aproxima-se da saturação e os operadores tendem a diversificar ainda mais a oferta",
-                        "Transforma-se completamente em um novo formato sem relação com o anterior"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "Na fase de vulnerabilidade, o formato vai-se gradualmente aproximando da saturação e, perante a diminuição do crescimento, os operadores tendem a diversificar ainda mais a oferta."
-                },
-                {
-                    question: "Qual das seguintes empresas NÃO é mencionada como um dos principais grupos de distribuição em Portugal?",
-                    options: [
-                        "Sonae",
-                        "Jerónimo Martins",
-                        "Auchan",
-                        "Supa (Pão-de-Açúcar)"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "Embora a Auchan seja mencionada como operador estrangeiro que entrou em Portugal, os principais grupos de distribuição nacionais formados são a Sonae e a Jerónimo Martins."
-                },
-                {
-                    question: "Em relação às estruturas organizacionais simples, qual das seguintes afirmações é VERDADEIRA?",
-                    options: [
-                        "Possuem múltiplos níveis hierárquicos e departamentos especializados",
-                        "Caracterizam-se por um reduzido número de níveis hierárquicos (normalmente dois)",
-                        "São típicas das grandes cadeias de distribuição modernas",
-                        "Têm uma forte tecnoestrutura constituída por vários departamentos especializados"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "As estruturas simples na maioria das empresas de comércio caracterizam-se por um reduzido número de níveis hierárquicos (normalmente dois)."
-                },
-                {
-                    question: "Qual das seguintes tendências de evolução do comércio NÃO é mencionada no material?",
-                    options: [
-                        "Crescente valorização da componente serviço (qualidade no serviço de venda e pós-venda)",
-                        "Reforço dos valores da proximidade, comodidade, qualidade e serviço",
-                        "Redução do uso de tecnologias para manter a tradição do comércio",
-                        "Crescimento do hard discount, fruto da pressão de uma crise económica"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "O material menciona a 'Crescente utilização das novas tecnologias', não a redução do seu uso. As outras opções são tendências de evolução mencionadas."
-                },
-                {
-                    question: "Em relação à estratégia comercial dos hipermercados, qual das seguintes afirmações é CORRETA?",
-                    options: [
-                        "Baseiam-se principalmente em atendimento personalizado e produtos de luxo",
-                        "Centram sua atuação num sortido largo e profundo, vocacionando-se para a compra forte ou de abastecimento mensal",
-                        "Focalizam-se exclusivamente em produtos de marca própria com preços premium",
-                        "Priorizam a localização em centros históricos de cidades pequenas"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "Os hipermercados centram a sua atuação num sortido largo e profundo, vocacionando-se para a chamada compra forte ou de abastecimento mensal."
-                },
-                {
-                    question: "Qual das seguintes alterações no mercado português NÃO é mencionada como impactando o setor do comércio?",
-                    options: [
-                        "Aumento do poder de compra e alteração da estrutura de consumo",
-                        "Envelhecimento da população e melhor nível educacional e cultural",
-                        "Maior grau de motorização e equipamento do lar",
-                        "Redução da influência dos mass-media na formação das preferências de consumo"
-                    ],
-                    correctAnswer: 3,
-                    explanation: "O material menciona exatamente o oposto: 'Numa generalização dos mass-média que, tornando facilmente acessível a toda a gente uma informação/publicidade sobre produtos, marcas e insígnias, tem repercussões numa maior homogeneização das necessidades'."
-                },
-                {
-                    question: "Qual foi o primeiro supermercado em Portugal a ter parque de estacionamento?",
-                    options: [
-                        "Pingo Doce (Chiado)",
-                        "Pão-de-Açúcar (Alcântara)",
-                        "Continente (Matosinhos)",
-                        "Jumbo (Alfragide)"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "Em 1970 abre o primeiro Pão-de-Açúcar, na Avenida dos Estados Unidos da América, em Lisboa, abrindo no ano seguinte o Pão-de-Açúcar de Alcântara, o primeiro supermercado com parque de estacionamento."
-                },
-                {
-                    question: "Qual das seguintes afirmações sobre o comércio em Portugal é VERDADEIRA?",
-                    options: [
-                        "O comércio português modernizou-se antes dos nossos parceiros europeus",
-                        "A modernização do comércio em Portugal foi tardia, mas ocorreu de forma mais rápida",
-                        "Portugal adotou o modelo de desenvolvimento predominante na Europa do Norte",
-                        "A modernização do comércio começou logo após a II Guerra Mundial"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "A vaga de modernização do comércio em Portugal foi tardia, o que está relacionado com o atraso económico português, mas o processo, tendo começado mais tarde, a partir de meados da década de 80, ocorreu de forma mais rápida."
-                },
-                {
-                    question: "Qual das seguintes NÃO é uma característica do comércio europeu mencionada no material?",
-                    options: [
-                        "Predominância das micro empresas (92% das empresas deste sector)",
-                        "Diferenças geográficas muito acentuadas entre o Norte e o Sul",
-                        "Fácil adaptação ao comércio electrónico",
-                        "Processo de concentração quer a nível de grosso quer de retalho"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "O material menciona especificamente a 'Difícil adaptação ao comércio electrónico' como uma das características do comércio europeu."
-                },
-                {
-                    question: "Qual das seguintes empresas foi a primeira a entrar no mercado português de hard discount?",
-                    options: [
-                        "Minipreço",
-                        "Lidl",
-                        "Aldi",
-                        "Dia"
-                    ],
-                    correctAnswer: 1,
-                    explanation: "Em 1995 é a chegada dos hard discounters alemães com a entrada da Lidl."
-                },
-                {
-                    question: "Qual das seguintes afirmações sobre as estruturas organizacionais é FALSA?",
-                    options: [
-                        "As estruturas simples caracterizam-se por um reduzido número de níveis hierárquicos",
-                        "Nas estruturas simples, todas as decisões são centralizadas no empresário",
-                        "As estruturas funcionais evoluídas são caracterizadas por pouca diferenciação de funções",
-                        "Nas estruturas funcionais evoluídas, existe grande diferenciação de funções e separação em departamentos próprios"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "As estruturas funcionais evoluídas são caracterizadas por grande diferenciação de funções e com a sua separação em departamentos próprios, não por pouca diferenciação."
-                },
-                {
-                    question: "Qual das seguintes NÃO é mencionada como uma tendência de evolução do comércio?",
-                    options: [
-                        "Crescente valorização da componente serviço",
-                        "Reforço dos valores da proximidade, comodidade, qualidade e serviço",
-                        "Crescimento do hard discount",
-                        "Redução da utilização de tecnologias"
-                    ],
-                    correctAnswer: 3,
-                    explanation: "O material menciona a 'Crescente utilização das novas tecnologias', não a redução da utilização de tecnologias."
-                },
-                {
-                    question: "Qual das seguintes afirmações sobre os consumidores portugueses é VERDADEIRA?",
-                    options: [
-                        "O consumidor português está a tornar-se progressivamente mais jovem",
-                        "O nível educacional e cultural dos consumidores está a diminuir",
-                        "O consumidor está a tornar-se mais envelhecido, com melhor nível educacional e cultural",
-                        "Não há preocupações com produtos naturais e ecológicos"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "Um consumidor progressivamente mais envelhecido, com melhor nível educacional e cultural e, portanto, mais informado e exigente."
-                },
-                {
-                    question: "Qual das seguintes afirmações sobre a concorrência no mercado português é FALSA?",
-                    options: [
-                        "A concorrência tornou-se mais competitiva e agressiva",
-                        "Novas cadeias economicamente poderosas entraram no mercado",
-                        "Houve uma redução significativa das lojas de marcas",
-                        "As novas cadeias introduziram novas técnicas de venda"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "O material menciona um 'aumento significativo das lojas de marcas', não uma redução."
-                },
-                {
-                    question: "Qual das seguintes afirmações sobre os produtos no mercado português é VERDADEIRA?",
-                    options: [
-                        "Há uma menor disponibilidade de produtos em quantidade e diversidade",
-                        "O consumo de produtos de marca está a diminuir",
-                        "Há uma maior disponibilidade de produtos em quantidade e diversidade",
-                        "O consumo de produtos estrangeiros está a diminuir"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "Numa maior disponibilidade de produtos em quantidade e diversidade, resultante do aumento de poder de compra e da entrada de cadeias estrangeiras."
-                },
-                {
-                    question: "Qual das seguintes afirmações sobre a cadeia de distribuição é FALSA?",
-                    options: [
-                        "Houve alterações nas relações produtores/distribuidores",
-                        "As condições de compra se tornaram um fator crítico de sucesso",
-                        "A logística tornou-se numa preocupação secundária das empresas",
-                        "Houve desenvolvimento de uma área de logística com níveis de tecnicidade relevantes"
-                    ],
-                    correctAnswer: 2,
-                    explanation: "A logística tornou-se numa preocupação CENTRAL das empresas, não secundária, exigindo níveis de tecnicidade relevantes."
-                }
-            ];
-            
-            // Generate quiz questions (10 random questions)
-            function generateQuizQuestions() {
-                // Shuffle array
-                const shuffled = [...allQuestions].sort(() => 0.5 - Math.random());
-                // Get first 10
-                return shuffled.slice(0, 10);
-            }
-            
-            let quizQuestions = [];
+            // Initialize quiz - hide all questions initially
+            questions.forEach(question => {
+                question.classList.remove('active');
+            });
             
             // Start quiz button event
             startQuizBtn.addEventListener('click', function() {
-                // Generate new random questions
-                quizQuestions = generateQuizQuestions();
-                
                 startQuizContainer.style.display = 'none';
                 quizTimerContainer.style.display = 'block';
                 quizContainer.style.display = 'block';
                 quizControls.style.display = 'flex';
-                
-                // Clear previous content
-                quizContainer.innerHTML = '';
-                
-                // Generate questions
-                quizQuestions.forEach((q, index) => {
-                    const questionDiv = document.createElement('div');
-                    questionDiv.className = 'quiz-question';
-                    questionDiv.id = `question${index + 1}`;
-                    
-                    const questionText = document.createElement('div');
-                    questionText.className = 'question-text';
-                    questionText.textContent = `${index + 1}. ${q.question}`;
-                    questionDiv.appendChild(questionText);
-                    
-                    const optionsContainer = document.createElement('div');
-                    optionsContainer.className = 'options-container';
-                    
-                    q.options.forEach((option, optionIndex) => {
-                        const optionDiv = document.createElement('div');
-                        optionDiv.className = 'option';
-                        optionDiv.setAttribute('data-correct', optionIndex === q.correctAnswer ? 'true' : 'false');
-                        optionDiv.textContent = `${String.fromCharCode(65 + optionIndex)}) ${option}`;
-                        optionsContainer.appendChild(optionDiv);
-                    });
-                    
-                    questionDiv.appendChild(optionsContainer);
-                    
-                    const feedbackCorrect = document.createElement('div');
-                    feedbackCorrect.className = 'feedback correct';
-                    feedbackCorrect.textContent = `Correto! ${q.explanation}`;
-                    questionDiv.appendChild(feedbackCorrect);
-                    
-                    const feedbackIncorrect = document.createElement('div');
-                    feedbackIncorrect.className = 'feedback incorrect';
-                    feedbackIncorrect.textContent = `Incorreto. ${q.explanation}`;
-                    questionDiv.appendChild(feedbackIncorrect);
-                    
-                    quizContainer.appendChild(questionDiv);
-                });
-                
                 startTimer();
                 showQuestion(0);
                 quizStarted = true;
-                
-                // Add event listeners to options
-                document.querySelectorAll('.option').forEach(option => {
-                    option.addEventListener('click', function() {
-                        // Remove selected class from all options in this question
-                        const options = this.parentElement.querySelectorAll('.option');
-                        options.forEach(opt => {
-                            opt.classList.remove('selected');
-                        });
-                        // Add selected class to clicked option
-                        this.classList.add('selected');
-                        // Store user answer
-                        const questionId = this.closest('.quiz-question').id;
-                        userAnswers[questionId] = {
-                            selected: this.textContent,
-                            isCorrect: this.getAttribute('data-correct') === 'true'
-                        };
-                    });
-                });
             });
             
             // Start timer function
             function startTimer() {
                 timerInterval = setInterval(function() {
                     timeLeft--;
+                    
                     // Format time as MM:SS
                     const minutes = Math.floor(timeLeft / 60);
                     const seconds = timeLeft % 60;
                     quizTimer.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                    
                     // Check if time is up
                     if (timeLeft <= 0) {
                         clearInterval(timerInterval);
@@ -1731,7 +1765,8 @@
                 } else {
                     prevBtn.disabled = false;
                 }
-                if (currentQuestion === quizQuestions.length - 1) {
+                
+                if (currentQuestion === questions.length - 1) {
                     nextBtn.style.display = 'none';
                     submitQuizBtn.style.display = 'block';
                 } else {
@@ -1742,7 +1777,6 @@
             
             // Show specific question
             function showQuestion(index) {
-                const questions = document.querySelectorAll('.quiz-question');
                 questions.forEach((question, i) => {
                     if (i === index) {
                         question.classList.add('active');
@@ -1750,17 +1784,39 @@
                         question.classList.remove('active');
                     }
                 });
+                
                 currentQuestion = index;
                 updateNavButtons();
             }
             
+            // Add event listeners to options
+            document.querySelectorAll('.option').forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remove selected class from all options in this question
+                    const options = this.parentElement.querySelectorAll('.option');
+                    options.forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    
+                    // Add selected class to clicked option
+                    this.classList.add('selected');
+                    
+                    // Store user answer
+                    const questionId = this.closest('.quiz-question').id;
+                    userAnswers[questionId] = {
+                        selected: this.textContent,
+                        isCorrect: this.getAttribute('data-correct') === 'true'
+                    };
+                });
+            });
+            
             // End quiz function
             function endQuiz() {
                 clearInterval(timerInterval);
+                
                 // Calculate score
                 correctAnswers = 0;
                 const answersHTML = [];
-                const questions = document.querySelectorAll('.quiz-question');
                 
                 questions.forEach((question, index) => {
                     const questionId = question.id;
@@ -1779,6 +1835,7 @@
                             }
                         });
                         question.querySelector('.feedback.correct').style.display = 'block';
+                        
                         // Add to answers summary
                         answersHTML.push(`
                             <div class="answer-item answer-correct">
@@ -1798,6 +1855,7 @@
                             }
                         });
                         question.querySelector('.feedback.incorrect').style.display = 'block';
+                        
                         // Add to answers summary
                         answersHTML.push(`
                             <div class="answer-item answer-incorrect">
@@ -1816,6 +1874,7 @@
                             }
                         });
                         question.querySelector('.feedback.incorrect').style.display = 'block';
+                        
                         // Add to answers summary
                         answersHTML.push(`
                             <div class="answer-item answer-incorrect">
@@ -1876,13 +1935,15 @@
             
             nextBtn.addEventListener('click', function() {
                 // Check if user has answered the current question
-                const currentQuestionElement = document.querySelectorAll('.quiz-question')[currentQuestion];
+                const currentQuestionElement = questions[currentQuestion];
                 const selectedOption = currentQuestionElement.querySelector('.option.selected');
+                
                 if (!selectedOption) {
                     alert('Por favor, selecione uma resposta antes de prosseguir.');
                     return;
                 }
-                if (currentQuestion < quizQuestions.length - 1) {
+                
+                if (currentQuestion < questions.length - 1) {
                     showQuestion(currentQuestion + 1);
                 }
             });
@@ -1890,12 +1951,14 @@
             // Submit quiz
             submitQuizBtn.addEventListener('click', function() {
                 // Check if user has answered the current question
-                const currentQuestionElement = document.querySelectorAll('.quiz-question')[currentQuestion];
+                const currentQuestionElement = questions[currentQuestion];
                 const selectedOption = currentQuestionElement.querySelector('.option.selected');
+                
                 if (!selectedOption) {
                     alert('Por favor, selecione uma resposta antes de finalizar o quiz.');
                     return;
                 }
+                
                 endQuiz();
             });
             
@@ -1939,8 +2002,14 @@
                 quizControls.style.display = 'none';
                 quizTimerContainer.style.display = 'none';
                 
-                // Reset quiz
-                quizContainer.innerHTML = '';
+                // Reset to first question (but don't show it yet)
+                questions.forEach((question, i) => {
+                    if (i === 0) {
+                        question.classList.remove('active');
+                    } else {
+                        question.classList.remove('active');
+                    }
+                });
             });
         });
     </script>
