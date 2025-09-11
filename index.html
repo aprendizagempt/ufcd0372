@@ -905,84 +905,10 @@
                 grid-template-columns: 1fr;
             }
         }
-
-        /* ===== ADDED FOR MOBILE OPTIMIZATION ===== */
-        /* Mobile Navigation Toggle */
-        .mobile-nav-toggle {
-            display: none;
-            background: rgba(0,0,0,0.1);
-            border: none;
-            color: var(--dark);
-            padding: 10px;
-            border-radius: 8px;
-            font-size: 1.5rem;
-            cursor: pointer;
-            position: absolute;
-            right: 20px;
-            top: 20px;
-            z-index: 1001;
-        }
-
-        @media (max-width: 768px) {
-            .mobile-nav-toggle {
-                display: block;
-            }
-            .nav-menu {
-                display: none;
-                flex-direction: column;
-                background: white;
-                padding: 20px;
-                border-radius: 12px;
-                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-                position: fixed;
-                top: 80px;
-                left: 20px;
-                right: 20px;
-                z-index: 1000;
-                max-height: 70vh;
-                overflow-y: auto;
-            }
-            .nav-menu.active {
-                display: flex;
-            }
-            .quiz-controls {
-                flex-direction: column;
-                gap: 10px;
-            }
-            .prev-btn, .next-btn, .submit-quiz-btn {
-                width: 100%;
-            }
-            .option {
-                padding: 16px;
-                font-size: 1rem;
-            }
-            .question-text {
-                font-size: 1.1rem;
-            }
-            .timer {
-                font-size: 2rem;
-            }
-            .score {
-                font-size: 2.5rem;
-            }
-            .start-quiz-btn {
-                padding: 16px;
-                font-size: 1.1rem;
-            }
-            .submit-btn, .restart-btn {
-                padding: 16px;
-                font-size: 1.1rem;
-            }
-            .form-control {
-                padding: 14px;
-                font-size: 1rem;
-            }
-        }
     </style>
 </head>
 <body>
     <header>
-        <button class="mobile-nav-toggle" id="navToggle">☰</button>
         <div class="container">
             <div class="header-content">
                 <h1 class="header-title">Curso UFCD 0372</h1>
@@ -1000,10 +926,11 @@
             </div>
         </div>
     </header>
+
     <!-- Navigation Menu -->
     <div class="nav-container">
         <div class="container">
-            <div class="nav-menu" id="navMenu">
+            <div class="nav-menu">
                 <a href="#sector-comercio" class="nav-link">Sector do Comércio</a>
                 <a href="#evolucao-portugal" class="nav-link">Evolução em Portugal</a>
                 <a href="#caracterizacao-sector" class="nav-link">Caracterização do Sector</a>
@@ -1013,11 +940,12 @@
             </div>
         </div>
     </div>
+
     <main class="container">
         <!-- Section 1: Sector do Comércio -->
         <section id="sector-comercio">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/1e40af/ffffff?text=História+do+Comércio');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/1e40af/ffffff?text=História+do+Comércio');">
                     <h2 class="section-title">1. Sector do Comércio</h2>
                     <p class="section-subtitle">Uma jornada pela evolução do comércio ao longo da história</p>
                 </div>
@@ -1050,10 +978,11 @@
                 </div>
             </div>
         </section>
+
         <!-- Section 2: Evolução em Portugal -->
         <section id="evolucao-portugal">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/059669/ffffff?text=Evolução+do+Comércio+em+Portugal');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/059669/ffffff?text=Evolução+do+Comércio+em+Portugal');">
                     <h2 class="section-title">Evolução Recente em Portugal</h2>
                     <p class="section-subtitle">A modernização do comércio português e seus marcos históricos</p>
                 </div>
@@ -1091,10 +1020,11 @@
                 </div>
             </div>
         </section>
+
         <!-- Section 3: Caracterização Atual -->
         <section id="caracterizacao-sector">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/7c3aed/ffffff?text=Caracterização+do+Sector');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/7c3aed/ffffff?text=Caracterização+do+Sector');">
                     <h2 class="section-title">1.2 Caracterização do Sector</h2>
                     <p class="section-subtitle">Dados atuais e tendências do comércio em Portugal e na Europa</p>
                 </div>
@@ -1167,10 +1097,11 @@
                 </div>
             </div>
         </section>
+
         <!-- Section 4: Modelos Organizacionais -->
         <section id="modelos-organizacionais">
             <div class="section-card">
-                <div class="section-header" style="background-image: url('https://placehold.co/1200x400/dc2626/ffffff?text=Modelos+Organizacionais');">
+                <div class="section-header" style="background-image: url('https://via.placeholder.com/1200x400/dc2626/ffffff?text=Modelos+Organizacionais');">
                     <h2 class="section-title">2. Modelos Organizacionais</h2>
                     <p class="section-subtitle">Estruturas, estratégias e mercados no sector do comércio</p>
                 </div>
@@ -1260,6 +1191,7 @@
                 </div>
             </div>
         </section>
+
         <!-- Quiz Section -->
         <section id="quiz">
             <div class="quiz-section">
@@ -1309,25 +1241,30 @@
                 </div>
             </div>
         </section>
+
         <!-- Email Form Section -->
         <section id="contacto">
             <div class="form-section">
                 <h2 class="form-title">Envie este Material por Email</h2>
                 <p class="form-subtitle">Preencha o formulário abaixo para receber este conteúdo no seu email.</p>
+                
                 <!-- Ligação ao Formspree -->
                 <form id="emailForm" action="https://formspree.io/f/movnrrzj" method="POST">
                     <div class="form-group">
                         <label for="email" class="form-label">Seu Email *</label>
                         <input type="email" id="email" name="email" class="form-control" required placeholder="seuemail@exemplo.com">
                     </div>
+                    
                     <div class="form-group">
                         <label for="subject" class="form-label">Assunto *</label>
                         <input type="text" id="subject" name="subject" class="form-control" required placeholder="Material do Curso UFCD 0372">
                     </div>
+                    
                     <div class="form-group">
                         <label for="message" class="form-label">Mensagem *</label>
                         <textarea id="message" name="message" class="form-control" required placeholder="Adicione uma mensagem personalizada..."></textarea>
                     </div>
+                    
                     <!-- Banners de feedback -->
                     <div id="formStatus"></div>
                     <div id="successBanner" class="alert alert-success" style="display:none;">
@@ -1338,11 +1275,13 @@
                         <h3>Erro ao enviar mensagem.</h3>
                         <p>Tente novamente mais tarde.</p>
                     </div>
+                    
                     <button type="submit" id="submitBtn" class="submit-btn">Enviar Material por Email</button>
                 </form>
             </div>
         </section>
     </main>
+
     <footer>
         <div class="container">
             <div class="footer-content">
@@ -1354,23 +1293,13 @@
             </div>
         </div>
     </footer>
+
     <script>
-        // Mobile Navigation Toggle
-        document.getElementById('navToggle').addEventListener('click', function() {
-            document.getElementById('navMenu').classList.toggle('active');
-        });
-
-        // Close menu when clicking a link
-        document.querySelectorAll('.nav-link').forEach(link => {
-            link.addEventListener('click', function() {
-                document.getElementById('navMenu').classList.remove('active');
-            });
-        });
-
         document.addEventListener('DOMContentLoaded', function() {
             // Highlight active navigation link on scroll
             const navLinks = document.querySelectorAll('.nav-link');
             const sections = document.querySelectorAll('section');
+            
             function highlightNav() {
                 let currentSection = '';
                 sections.forEach(section => {
@@ -1387,7 +1316,9 @@
                     }
                 });
             }
+            
             window.addEventListener('scroll', highlightNav);
+            
             // Smooth scrolling for navigation links
             navLinks.forEach(link => {
                 link.addEventListener('click', function(e) {
@@ -1400,27 +1331,33 @@
                     });
                 });
             });
+            
             // Email form submission
             const form = document.getElementById('emailForm');
             const submitBtn = document.getElementById('submitBtn');
             const successBanner = document.getElementById('successBanner');
             const errorBanner = document.getElementById('errorBanner');
+            
             form.addEventListener('submit', async function(e) {
                 e.preventDefault();
                 const formData = new FormData(form);
+                
                 submitBtn.disabled = true;
                 submitBtn.textContent = "Enviando...";
                 successBanner.style.display = "none";
                 errorBanner.style.display = "none";
+                
                 try {
                     const response = await fetch(form.action, {
                         method: form.method,
                         body: formData,
                         headers: { 'Accept': 'application/json' }
                     });
+                    
                     if (response.ok) {
                         successBanner.style.display = "block";
                         form.reset();
+                        
                         setTimeout(() => {
                             successBanner.style.display = "none";
                         }, 5000);
@@ -1434,6 +1371,7 @@
                     submitBtn.textContent = "Enviar Material por Email";
                 }
             });
+            
             // Quiz functionality
             const startQuizContainer = document.getElementById('startQuizContainer');
             const startQuizBtn = document.getElementById('startQuizBtn');
@@ -1452,6 +1390,7 @@
             const studyReminder = document.getElementById('studyReminder');
             const restartBtn = document.getElementById('restartBtn');
             const quizTimer = document.getElementById('quizTimer');
+            
             let currentQuestion = 0;
             let userAnswers = {};
             let correctAnswers = 0;
@@ -1459,6 +1398,7 @@
             let timerInterval;
             let quizExpired = false;
             let quizStarted = false;
+            
             // All possible quiz questions (20 questions to ensure variety)
             const allQuestions = [
                 {
@@ -1682,6 +1622,7 @@
                     explanation: "A logística tornou-se numa preocupação CENTRAL das empresas, não secundária, exigindo níveis de tecnicidade relevantes."
                 }
             ];
+            
             // Generate quiz questions (10 random questions)
             function generateQuizQuestions() {
                 // Shuffle array
@@ -1689,28 +1630,36 @@
                 // Get first 10
                 return shuffled.slice(0, 10);
             }
+            
             let quizQuestions = [];
+            
             // Start quiz button event
             startQuizBtn.addEventListener('click', function() {
                 // Generate new random questions
                 quizQuestions = generateQuizQuestions();
+                
                 startQuizContainer.style.display = 'none';
                 quizTimerContainer.style.display = 'block';
                 quizContainer.style.display = 'block';
                 quizControls.style.display = 'flex';
+                
                 // Clear previous content
                 quizContainer.innerHTML = '';
+                
                 // Generate questions
                 quizQuestions.forEach((q, index) => {
                     const questionDiv = document.createElement('div');
                     questionDiv.className = 'quiz-question';
                     questionDiv.id = `question${index + 1}`;
+                    
                     const questionText = document.createElement('div');
                     questionText.className = 'question-text';
                     questionText.textContent = `${index + 1}. ${q.question}`;
                     questionDiv.appendChild(questionText);
+                    
                     const optionsContainer = document.createElement('div');
                     optionsContainer.className = 'options-container';
+                    
                     q.options.forEach((option, optionIndex) => {
                         const optionDiv = document.createElement('div');
                         optionDiv.className = 'option';
@@ -1718,20 +1667,26 @@
                         optionDiv.textContent = `${String.fromCharCode(65 + optionIndex)}) ${option}`;
                         optionsContainer.appendChild(optionDiv);
                     });
+                    
                     questionDiv.appendChild(optionsContainer);
+                    
                     const feedbackCorrect = document.createElement('div');
                     feedbackCorrect.className = 'feedback correct';
                     feedbackCorrect.textContent = `Correto! ${q.explanation}`;
                     questionDiv.appendChild(feedbackCorrect);
+                    
                     const feedbackIncorrect = document.createElement('div');
                     feedbackIncorrect.className = 'feedback incorrect';
                     feedbackIncorrect.textContent = `Incorreto. ${q.explanation}`;
                     questionDiv.appendChild(feedbackIncorrect);
+                    
                     quizContainer.appendChild(questionDiv);
                 });
+                
                 startTimer();
                 showQuestion(0);
                 quizStarted = true;
+                
                 // Add event listeners to options
                 document.querySelectorAll('.option').forEach(option => {
                     option.addEventListener('click', function() {
@@ -1751,6 +1706,7 @@
                     });
                 });
             });
+            
             // Start timer function
             function startTimer() {
                 timerInterval = setInterval(function() {
@@ -1767,6 +1723,7 @@
                     }
                 }, 1000);
             }
+            
             // Update navigation buttons based on current question
             function updateNavButtons() {
                 if (currentQuestion === 0) {
@@ -1782,6 +1739,7 @@
                     submitQuizBtn.style.display = 'none';
                 }
             }
+            
             // Show specific question
             function showQuestion(index) {
                 const questions = document.querySelectorAll('.quiz-question');
@@ -1795,6 +1753,7 @@
                 currentQuestion = index;
                 updateNavButtons();
             }
+            
             // End quiz function
             function endQuiz() {
                 clearInterval(timerInterval);
@@ -1802,10 +1761,12 @@
                 correctAnswers = 0;
                 const answersHTML = [];
                 const questions = document.querySelectorAll('.quiz-question');
+                
                 questions.forEach((question, index) => {
                     const questionId = question.id;
                     const questionNumber = index + 1;
                     const questionText = question.querySelector('.question-text').textContent;
+                    
                     if (userAnswers[questionId] && userAnswers[questionId].isCorrect) {
                         correctAnswers++;
                         // Show correct answer feedback
@@ -1866,9 +1827,11 @@
                         `);
                     }
                 });
+                
                 // Display results
                 scoreElement.textContent = `${correctAnswers}/10`;
                 scoreText.textContent = `Você acertou ${correctAnswers} de 10 perguntas.`;
+                
                 // Show or hide failed banner
                 if (correctAnswers < 7 || quizExpired) {
                     failedBanner.style.display = 'block';
@@ -1879,31 +1842,38 @@
                     resultMessage.textContent = "PARABÉNS! Você foi APROVADO no quiz!";
                     resultMessage.className = "result-message passed";
                 }
+                
                 // Always show the study reminder
                 studyReminder.style.display = 'block';
+                
                 // Display answers summary
                 answersSummary.innerHTML = `
                     <h4 class="font-bold mb-4">Detalhes das Respostas:</h4>
                     ${answersHTML.join('')}
                 `;
+                
                 // Show results container
                 resultsContainer.style.display = 'block';
+                
                 // Hide quiz container
                 quizContainer.style.display = 'none';
                 quizControls.style.display = 'none';
                 quizTimerContainer.style.display = 'none';
             }
+            
             // Get correct answer for a question
             function getCorrectAnswer(question) {
                 const correctOption = question.querySelector('.option[data-correct="true"]');
                 return correctOption ? correctOption.textContent : "Não disponível";
             }
+            
             // Event listeners for navigation buttons
             prevBtn.addEventListener('click', function() {
                 if (currentQuestion > 0) {
                     showQuestion(currentQuestion - 1);
                 }
             });
+            
             nextBtn.addEventListener('click', function() {
                 // Check if user has answered the current question
                 const currentQuestionElement = document.querySelectorAll('.quiz-question')[currentQuestion];
@@ -1916,6 +1886,7 @@
                     showQuestion(currentQuestion + 1);
                 }
             });
+            
             // Submit quiz
             submitQuizBtn.addEventListener('click', function() {
                 // Check if user has answered the current question
@@ -1927,6 +1898,7 @@
                 }
                 endQuiz();
             });
+            
             // Restart quiz
             restartBtn.addEventListener('click', function() {
                 // Reset variables
@@ -1936,28 +1908,37 @@
                 timeLeft = 180;
                 quizExpired = false;
                 quizTimer.textContent = "03:00";
+                
                 // Clear timer
                 clearInterval(timerInterval);
+                
                 // Reset all options
                 document.querySelectorAll('.option').forEach(option => {
                     option.classList.remove('selected', 'correct', 'incorrect');
                 });
+                
                 // Hide all feedback
                 document.querySelectorAll('.feedback').forEach(feedback => {
                     feedback.style.display = 'none';
                 });
+                
                 // Hide failed banner
                 failedBanner.style.display = 'none';
+                
                 // Hide study reminder
                 studyReminder.style.display = 'none';
+                
                 // Hide results container
                 resultsContainer.style.display = 'none';
+                
                 // Show start quiz container
                 startQuizContainer.style.display = 'block';
+                
                 // Hide quiz container and controls
                 quizContainer.style.display = 'none';
                 quizControls.style.display = 'none';
                 quizTimerContainer.style.display = 'none';
+                
                 // Reset quiz
                 quizContainer.innerHTML = '';
             });
