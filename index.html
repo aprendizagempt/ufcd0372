@@ -18,7 +18,7 @@
             line-height: 1.6;
             min-height: 100vh;
             scroll-behavior: smooth;
-            padding-bottom: 80px; /* Espaço para menu fixo */
+            padding-bottom: 70px;
         }
         .container {
             max-width: 1200px;
@@ -28,25 +28,25 @@
 
         /* Header */
         header {
-            background: white;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            background: linear-gradient(90deg, #2563eb, #1d4ed8);
+            color: white;
             padding: 16px;
-            text-align: center;
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: linear-gradient(90deg, #2563eb, #1d4ed8);
-            color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
         .header-title {
             font-size: 1.8rem;
             font-weight: 700;
             margin-bottom: 8px;
+            text-align: center;
         }
         .header-subtitle {
             font-size: 1rem;
             opacity: 0.9;
             margin-bottom: 12px;
+            text-align: center;
         }
         .download-btn {
             background: white;
@@ -56,9 +56,12 @@
             font-weight: 600;
             text-decoration: none;
             display: inline-block;
-            margin: 8px 0;
+            margin: 8px auto;
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
             transition: all 0.3s ease;
+            text-align: center;
+            display: block;
+            max-width: 300px;
         }
         .download-btn:hover {
             transform: translateY(-2px);
@@ -67,7 +70,6 @@
 
         /* Mobile Navigation */
         .mobile-nav-toggle {
-            display: none;
             background: rgba(255,255,255,0.2);
             border: none;
             color: white;
@@ -78,40 +80,49 @@
             position: absolute;
             right: 16px;
             top: 16px;
+            z-index: 1001;
         }
         .nav-menu {
+            display: none;
+            flex-direction: column;
+            background: rgba(255,255,255,0.95);
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 70px;
+            left: 16px;
+            right: 16px;
+            z-index: 1000;
+            max-height: 70vh;
+            overflow-y: auto;
+            gap: 12px;
+        }
+        .nav-menu.active {
             display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-            padding: 16px 0;
-            background: rgba(255,255,255,0.1);
-            border-radius: 12px;
-            margin: 16px auto;
         }
         .nav-link {
-            padding: 10px 16px;
-            border-radius: 20px;
+            padding: 14px 20px;
+            border-radius: 12px;
             text-decoration: none;
-            color: white;
-            font-weight: 500;
-            font-size: 0.9rem;
-            background: rgba(255,255,255,0.2);
-            transition: all 0.3s ease;
-            text-align: center;
-            flex: 1 1 120px;
-            max-width: 140px;
-        }
-        .nav-link:hover, .nav-link.active {
-            background: white;
             color: #2563eb;
+            font-weight: 600;
+            font-size: 1rem;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover {
             transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background: #dbeafe;
         }
 
         /* Sections */
         section {
-            margin: 32px 0;
-            scroll-margin-top: 120px;
+            margin: 24px 0;
+            scroll-margin-top: 100px;
         }
         .section-card {
             background: white;
@@ -121,7 +132,7 @@
             margin-bottom: 24px;
         }
         .section-header {
-            height: 180px;
+            height: 160px;
             background-size: cover;
             background-position: center;
             display: flex;
@@ -139,7 +150,7 @@
             background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
         }
         .section-title {
-            font-size: 1.6rem;
+            font-size: 1.5rem;
             font-weight: 700;
             color: white;
             position: relative;
@@ -147,7 +158,7 @@
             margin-bottom: 8px;
         }
         .section-subtitle {
-            font-size: 1rem;
+            font-size: 0.95rem;
             color: rgba(255,255,255,0.9);
             position: relative;
             z-index: 1;
@@ -167,6 +178,7 @@
             margin-bottom: 12px;
             font-size: 0.95rem;
             color: #475569;
+            text-align: justify;
         }
         .highlight-box {
             background: #dbeafe;
@@ -185,9 +197,14 @@
         }
         .stat-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1fr;
             gap: 12px;
             margin: 16px 0;
+        }
+        @media (min-width: 768px) {
+            .stat-grid {
+                grid-template-columns: 1fr 1fr;
+            }
         }
         .stat-item {
             text-align: center;
@@ -197,11 +214,16 @@
         }
         .market-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1fr;
             gap: 16px;
             margin: 20px 0;
         }
         @media (min-width: 768px) {
+            .market-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (min-width: 1024px) {
             .market-grid {
                 grid-template-columns: 1fr 1fr 1fr 1fr;
             }
@@ -213,7 +235,7 @@
             border-radius: 16px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.08);
             padding: 20px;
-            margin: 32px 0;
+            margin: 24px 0;
         }
         .quiz-title {
             text-align: center;
@@ -221,6 +243,13 @@
             font-weight: 700;
             margin-bottom: 16px;
             color: #1e293b;
+        }
+        .start-quiz-container {
+            text-align: center;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            margin-bottom: 20px;
         }
         .start-quiz-btn {
             background: linear-gradient(90deg, #2563eb, #1d4ed8);
@@ -235,12 +264,19 @@
             margin: 20px 0;
             box-shadow: 0 4px 6px rgba(37,99,235,0.3);
         }
+        .timer-container {
+            text-align: center;
+            padding: 16px;
+            background: #fef2f2;
+            border-radius: 12px;
+            border: 2px solid #ef4444;
+            margin: 16px 0;
+        }
         .timer {
-            font-size: 1.8rem;
+            font-size: 2rem;
             font-weight: 700;
             color: #dc2626;
-            text-align: center;
-            margin: 16px 0;
+            margin: 8px 0;
         }
         .quiz-question {
             background: #f8fafc;
@@ -253,17 +289,23 @@
             font-weight: 600;
             margin-bottom: 16px;
             font-size: 1.1rem;
+            line-height: 1.4;
+        }
+        .options-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
         }
         .option {
             padding: 16px;
             background: white;
             border: 2px solid #e2e8f0;
             border-radius: 12px;
-            margin: 8px 0;
             cursor: pointer;
             font-size: 1rem;
             transition: all 0.2s ease;
             text-align: left;
+            line-height: 1.4;
         }
         .option:hover {
             border-color: #2563eb;
@@ -274,19 +316,53 @@
             background: #dbeafe;
             font-weight: 600;
         }
+        .option.correct {
+            border-color: #10b981;
+            background: #dcfce7;
+            color: #059669;
+        }
+        .option.incorrect {
+            border-color: #ef4444;
+            background: #fee2e2;
+            color: #dc2626;
+        }
+        .feedback {
+            margin-top: 16px;
+            padding: 16px;
+            border-radius: 12px;
+            font-weight: 600;
+            display: none;
+        }
+        .feedback.correct {
+            background: #dcfce7;
+            color: #059669;
+            border: 1px solid #86efac;
+        }
+        .feedback.incorrect {
+            background: #fee2e2;
+            color: #dc2626;
+            border: 1px solid #fca5a5;
+        }
         .quiz-controls {
             display: flex;
+            flex-direction: column;
             gap: 12px;
             margin: 20px 0;
         }
+        @media (min-width: 768px) {
+            .quiz-controls {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
         .quiz-btn {
-            flex: 1;
             padding: 14px;
             border-radius: 12px;
             font-weight: 600;
             border: none;
             cursor: pointer;
             font-size: 1rem;
+            flex: 1;
         }
         .prev-btn {
             background: #94a3b8;
@@ -296,17 +372,71 @@
             background: #2563eb;
             color: white;
         }
+        .submit-quiz-btn {
+            padding: 16px;
+            font-size: 1.1rem;
+            width: 100%;
+            margin-top: 20px;
+        }
+        @media (min-width: 768px) {
+            .submit-quiz-btn {
+                width: auto;
+                max-width: 300px;
+                margin: 20px auto 0;
+            }
+        }
+
+        /* Results */
+        .results-container {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 16px;
+            margin: 20px 0;
+        }
+        .score {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #2563eb;
+            text-align: center;
+            margin: 16px 0;
+        }
+        .failed-banner {
+            background: #fee2e2;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #ef4444;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .result-message {
+            text-align: center;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 16px 0;
+            padding: 16px;
+            border-radius: 12px;
+        }
+        .answer-item {
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 12px;
+            background: white;
+            border-left: 4px solid #10b981;
+        }
+        .answer-incorrect {
+            border-left-color: #ef4444;
+        }
         .restart-btn {
             background: #10b981;
             color: white;
-            padding: 14px;
+            padding: 16px;
             border-radius: 12px;
             font-weight: 600;
             border: none;
             cursor: pointer;
             width: 100%;
             margin: 20px 0;
-            font-size: 1rem;
+            font-size: 1.1rem;
         }
 
         /* Form */
@@ -315,7 +445,7 @@
             border-radius: 16px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.08);
             padding: 20px;
-            margin: 32px 0;
+            margin: 24px 0;
         }
         .form-title {
             text-align: center;
@@ -345,44 +475,11 @@
             font-size: 1.1rem;
         }
 
-        /* Results */
-        .results-container {
-            background: #f8fafc;
-            padding: 20px;
-            border-radius: 16px;
-            margin: 20px 0;
-        }
-        .score {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #2563eb;
-            text-align: center;
-            margin: 16px 0;
-        }
-        .failed-banner {
-            background: #fee2e2;
-            padding: 20px;
-            border-radius: 12px;
-            border: 2px solid #ef4444;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-        .answer-item {
-            padding: 16px;
-            margin: 12px 0;
-            border-radius: 12px;
-            background: white;
-            border-left: 4px solid #10b981;
-        }
-        .answer-incorrect {
-            border-left-color: #ef4444;
-        }
-
         /* Footer */
         footer {
             background: #1e293b;
             color: white;
-            padding: 20px;
+            padding: 16px;
             text-align: center;
             font-size: 0.9rem;
             position: fixed;
@@ -392,39 +489,30 @@
             z-index: 999;
         }
 
-        /* Mobile Menu Toggle */
-        @media (max-width: 768px) {
-            .nav-menu {
-                display: none;
-                flex-direction: column;
-                gap: 8px;
-                background: rgba(255,255,255,0.95);
-                padding: 20px;
-                border-radius: 16px;
-                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-                position: fixed;
-                top: 70px;
-                left: 16px;
-                right: 16px;
-                z-index: 1000;
-                max-height: 70vh;
-                overflow-y: auto;
-            }
-            .nav-menu.active {
-                display: flex;
-            }
-            .mobile-nav-toggle {
-                display: block;
-            }
-            .section-header {
-                height: 150px;
-            }
-            .market-grid {
-                grid-template-columns: 1fr;
-            }
-            .stat-grid {
-                grid-template-columns: 1fr;
-            }
+        /* Scroll to top button */
+        .scroll-top {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            background: #2563eb;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            cursor: pointer;
+            z-index: 998;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        .scroll-top.show {
+            opacity: 1;
+            visibility: visible;
         }
 
         /* Animations */
@@ -539,12 +627,15 @@
         <section id="quiz">
             <div class="quiz-section">
                 <h2 class="quiz-title">Quiz: Teste seus Conhecimentos</h2>
-                <div id="startQuizContainer">
+                <div id="startQuizContainer" class="start-quiz-container">
                     <p>10 perguntas | 3 minutos | Mínimo 7 acertos</p>
                     <button id="startQuizBtn" class="start-quiz-btn">▶️ Começar Quiz</button>
                 </div>
                 <div id="quizTimerContainer" style="display:none;">
-                    <div class="timer" id="quizTimer">03:00</div>
+                    <div class="timer-container">
+                        <div>Tempo Restante:</div>
+                        <div class="timer" id="quizTimer">03:00</div>
+                    </div>
                 </div>
                 <div id="quizContainer" style="display:none;"></div>
                 <div class="quiz-controls" id="quizControls" style="display:none;">
@@ -558,7 +649,8 @@
                         <p>Consulte seu formador</p>
                     </div>
                     <div class="score" id="score">0/10</div>
-                    <div id="resultMessage"></div>
+                    <div class="result-message" id="resultMessage"></div>
+                    <div id="answersSummary"></div>
                     <button class="restart-btn" id="restartBtn">🔄 Refazer Quiz</button>
                 </div>
             </div>
@@ -581,6 +673,8 @@
         </section>
     </main>
 
+    <div class="scroll-top" id="scrollTop">↑</div>
+
     <footer>
         <p>© 2025 UFCD 0372 - Comércio: Evolução e Modelos</p>
         <p>Formador: José Cardoso Teixeira | IEFP Viseu</p>
@@ -592,17 +686,39 @@
             document.getElementById('navMenu').classList.toggle('active');
         });
 
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('navMenu').classList.remove('active');
+            });
+        });
+
         // Smooth Scrolling
         document.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', function(e) {
                 e.preventDefault();
-                document.getElementById('navMenu').classList.remove('active');
                 const targetId = this.getAttribute('href');
                 const targetSection = document.querySelector(targetId);
                 window.scrollTo({
                     top: targetSection.offsetTop - 80,
                     behavior: 'smooth'
                 });
+            });
+        });
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
             });
         });
 
@@ -617,7 +733,7 @@
         });
 
         // Quiz Functionality
-        const quizQuestions = [
+        const quizData = [
             {q: "Teoria da Roda do Comércio tem quantas fases?", o: ["2", "3", "4", "5"], a: 1, e: "Fase inicial, desenvolvimento e vulnerabilidade."},
             {q: "Ano do 1º hipermercado de 2ª geração em PT?", o: ["1970", "1985", "1995", "2000"], a: 1, e: "1985 - Continente de Matosinhos."},
             {q: "Volume de negócios em 2009 (milhões €)?", o: ["85.247", "127.481", "215.632", "98.765"], a: 1, e: "127.481 milhões de euros."},
@@ -672,7 +788,7 @@
         function renderQuestion(index) {
             currentQuestion = index;
             const quizContainer = document.getElementById('quizContainer');
-            const q = quizQuestions[index];
+            const q = quizData[index];
             
             quizContainer.innerHTML = `
                 <div class="quiz-question">
@@ -682,6 +798,8 @@
                             `<div class="option" data-index="${i}">${String.fromCharCode(65 + i)}) ${option}</div>`
                         ).join('')}
                     </div>
+                    <div class="feedback correct">✓ Correto! ${q.e}</div>
+                    <div class="feedback incorrect">✗ Incorreto. ${q.e}</div>
                 </div>
             `;
             
@@ -697,8 +815,10 @@
                 }
             });
             
+            document.querySelectorAll('.feedback').forEach(f => f.style.display = 'none');
+            
             document.getElementById('prevBtn').disabled = index === 0;
-            if (index === quizQuestions.length - 1) {
+            if (index === quizData.length - 1) {
                 document.getElementById('nextBtn').style.display = 'none';
                 document.getElementById('submitQuizBtn').style.display = 'block';
             } else {
@@ -710,11 +830,11 @@
         function navigateQuestion(direction) {
             const selectedOption = document.querySelector('.option.selected');
             if (!selectedOption && direction > 0) {
-                alert('Selecione uma resposta antes de continuar!');
+                alert('⚠️ Por favor, selecione uma resposta antes de continuar!');
                 return;
             }
             const newIndex = currentQuestion + direction;
-            if (newIndex >= 0 && newIndex < quizQuestions.length) {
+            if (newIndex >= 0 && newIndex < quizData.length) {
                 renderQuestion(newIndex);
             }
         }
@@ -723,9 +843,12 @@
             clearInterval(timerInterval);
             correctAnswers = 0;
             
-            quizQuestions.forEach((q, i) => {
+            quizData.forEach((q, i) => {
                 if (userAnswers[i] && userAnswers[i].isCorrect) {
                     correctAnswers++;
+                    document.querySelectorAll('.quiz-question')[i].querySelector('.feedback.correct').style.display = 'block';
+                } else {
+                    document.querySelectorAll('.quiz-question')[i].querySelector('.feedback.incorrect').style.display = 'block';
                 }
             });
             
@@ -735,12 +858,27 @@
             if (correctAnswers < 7 || quizExpired) {
                 document.getElementById('failedBanner').style.display = 'block';
                 resultMessage.innerHTML = quizExpired ? 
-                    '<p style="color:#ef4444; font-weight:600;">⏰ TEMPO ESGOTADO! REPROVADO</p>' :
-                    '<p style="color:#ef4444; font-weight:600;">❌ REPROVADO - Mínimo 7 acertos</p>';
+                    '<p style="color:#ef4444;">⏰ TEMPO ESGOTADO! REPROVADO</p>' :
+                    '<p style="color:#ef4444;">❌ REPROVADO - Mínimo 7 acertos</p>';
             } else {
                 document.getElementById('failedBanner').style.display = 'none';
-                resultMessage.innerHTML = '<p style="color:#10b981; font-weight:600;">✅ APROVADO! Parabéns!</p>';
+                resultMessage.innerHTML = '<p style="color:#10b981;">✅ APROVADO! Parabéns!</p>';
             }
+            
+            // Generate answers summary
+            let answersHTML = '<h3 style="text-align:center; margin:20px 0;">Detalhes das Respostas:</h3>';
+            quizData.forEach((q, i) => {
+                const isCorrect = userAnswers[i] && userAnswers[i].isCorrect;
+                const userAnswer = userAnswers[i] ? q.o[userAnswers[i].selected] : 'Não respondida';
+                answersHTML += `
+                    <div class="answer-item ${isCorrect ? '' : 'answer-incorrect'}">
+                        <strong>${i + 1}. ${q.q}</strong><br>
+                        ${isCorrect ? '✓ <span style="color:#10b981;">Resposta correta:</span>' : '✗ <span style="color:#ef4444;">Sua resposta:</span>'} ${userAnswer}<br>
+                        <span style="color:#64748b;">Resposta correta: ${q.o[q.a]}</span>
+                    </div>
+                `;
+            });
+            document.getElementById('answersSummary').innerHTML = answersHTML;
             
             document.getElementById('quizContainer').style.display = 'none';
             document.getElementById('quizControls').style.display = 'none';
